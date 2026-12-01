@@ -362,9 +362,11 @@ Collected from the conversion notes at the end of each deck (search for `Convers
   pointer kept for old links, and `LEGACY_ANCHORS` in `tools/build_schedule.py` keeps the renamed
   sessions' old `#tuesday-...` anchors working. Due date (Saturday of Week 14) and the five problem options are unchanged.
   On the same day Dan dropped the presentations: Thursday of Week 14 is a Lab 12 work session and
-  Tuesday of Week 15 is final exam review. Still on
-  Learning Suite: the Mapping Term Project document and the assignment name, which still say final
-  project and allow pairs.
+  Tuesday of Week 15 is final exam review. Learning Suite matches (checked 2026-11-19): the
+  assignment is "Lab 12 - Final Project: Choose Your Own Adventure", 60 points, due Sat Dec 5, with a
+  description that links the Lab 12 page, says individual and no presentation; no groups exist, the
+  old Mapping Term Project document is no longer attached, and the Schedule entries for Weeks 13-14
+  already say Lab 12.
 - **Lab headings: done for all eleven (2026-09-10).** Every lab now uses "Step by Step Instructions"
   with numbered, active-voice subsection headings and one continuous step sequence, and none names a
   semester. If a heading is ever renamed again, check for inbound anchor links first; there were
