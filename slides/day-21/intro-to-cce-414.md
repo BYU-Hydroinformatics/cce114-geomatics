@@ -47,7 +47,7 @@ Dr. Dan Ames
 
 ![bg right:40% w:92%](images/ce414-lab-collage.jpg)
 
-- **Prerequisites:** CCE 114 (this course) and CCE 270
+- **3 credit hours**; prerequisites CCE 114 (this course) and CCE 270
 - **Software:** **ArcGIS Pro**, not QGIS; the concepts carry straight over
 - **Eleven labs**, each a **ModelBuilder** model, then **Lab 12**: your own project
 - Two lectures a week, plus a reserved **open lab hour**
@@ -66,7 +66,31 @@ Dr. Dan Ames
 - **Cities Near Rivers** (our Week 10 hands-on) is the first example in CCE 414's **ModelBuilder** lecture
 - The **six metadata questions** from this course open nearly every CCE 414 lab
 
-<!-- This is the bridge slide. Three things students have just done in CCE 114 are the starting points of CCE 414. The map on the right is the example result of CCE 414's Lab 1: the same Utah County Walmart problem they solved in Lab 11, with the same three criteria (density over 5,000 people per square mile, within 2 miles of a major road, more than 2 miles from an existing store), with the recommended site starred. The Cities Near Rivers select, project, buffer and intersect they ran in QGIS in Week 10 is the worked example in CCE 414's Week 2 ModelBuilder lecture. The metadata infographic in most CCE 414 labs is literally titled "the six questions from CCE 114". -->
+<!-- This is the bridge slide. Three things students have just done in CCE 114 are the starting points of CCE 414. The map on the right is the example result of CCE 414's Lab 1: the same Utah County Walmart problem they solved in Lab 11, with the same three criteria (density over 5,000 people per square mile, within 2 miles of a major road, more than 2 miles from an existing store), with the recommended site starred. The Cities Near Rivers select, project, buffer and intersect they ran in QGIS in Week 10 is the worked example in CCE 414's Week 2 ModelBuilder lecture. The metadata infographic in most CCE 414 labs is literally titled "the six questions from CCE 114". Then go straight to the next slide, so nobody leaves thinking CCE 414 is a repeat. -->
+
+---
+
+# Not CCE 114 Again
+
+![bg right:30% w:94%](images/ce414-step-up.jpg)
+
+<div style="font-size: 0.64em;">
+
+| | CCE 114 | CCE 414 |
+| --- | --- | --- |
+| **Credits** | 2 | **3** |
+| **Class** | 50-minute sessions | 75-minute lectures, plus a lab hour |
+| **A lab** | Follow the steps to one result | **Build, run, and test a model**; report, two maps, a sensitivity table |
+| **Lab handout** | About 3,600 words | About **8,000** words |
+| **The math** | Buffers, overlays, simple map algebra | Map algebra, **flow routing**, **kriging**, **cost surfaces**, **RMSE** |
+| **Lab 12** | Your own site selection, a PDF report | Your own analysis: **video**, report, **project package** |
+| **Final exam** | QGIS practical | One open problem in ArcGIS Pro, a **three-hour** block |
+
+Same foundations, **harder questions**, and more of the thinking is yours
+
+</div>
+
+<!-- Say this plainly: CCE 414 is not a rerun of this course in different software. It is a 3-credit course where 114 is 2, and the labs are the main reason. A CCE 114 lab walks you to one result. A CCE 414 lab has you build a ModelBuilder model, run it, check its answer against imagery or a known value, re-run it with different assumptions and tabulate what moves, then write it up with two finished maps; each is 50 points on a five-part rubric. The word counts are the median length of the lab pages on the two course sites, without their hidden notes, and they are a fair proxy for how much each lab asks. The labs also lean on more quantitative ideas: D8 flow direction and accumulation, semivariograms, accumulated cost, error statistics. By the end, Lab 12 hands you nothing: your question, your data, your model, taught back on video. Students who did well here will do well there, but they should plan for it like a 3-credit engineering course, not an easy elective. The illustration is a flat vector image generated with gpt-image-2.5-flare on 2026-11-30 for this slide. -->
 
 ---
 
@@ -336,6 +360,7 @@ Who in Utah County lives more than **four minutes** from a fire station? Along t
 - Enjoyed the **analysis** weeks of CCE 114
 - Are headed toward **water resources**, **environmental**, or **transportation** work
 - Want **ArcGIS Pro** and ModelBuilder on your résumé
+- Are ready for a **3-credit** workload with substantial weekly labs
 
 </div>
 <div>
