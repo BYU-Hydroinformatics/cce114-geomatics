@@ -8,7 +8,7 @@ footer: "CCE 114 · Day 21 — Introduction to CCE 414"
 <!-- _class: lead -->
 <!-- _paginate: skip -->
 
-![bg right:45% w:95%](images/ce414-map-collage.jpg)
+![bg right:45% w:95%](images/ce414-lab-collage.jpg)
 
 ![w:110](images/byu-medallion.svg)
 
@@ -21,142 +21,52 @@ Civil & Construction Engineering
 Brigham Young University
 Dr. Dan Ames
 
-<!-- This is a preview lecture, not a hands-on session: no laptop needed today. The whole hour is a tour of the follow-on course, CCE 414, and of the engineering problems it solves with GIS. Lab 10, Domes for Mozambique, is still due Saturday. -->
+<!-- No laptop needed for the first part of today. This is a short tour of the follow-on course, CCE 414, built from what that course actually assigned this fall: every map on the title slide is an example result from one of its labs. After the tour, the rest of class and the lab hour are Lab 12 work time. -->
 
 <!-- stamp:begin -->
-<!-- _footer: '<span>CCE 114 · Day 21 — Introduction to CCE 414<span class="updated">Last Updated: 2026-11-17</span></span><span>© 2026 Daniel P. Ames · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>' -->
+<!-- _footer: '<span>CCE 114 · Day 21 — Introduction to CCE 414<span class="updated">Last Updated: 2026-11-30</span></span><span>© 2026 Daniel P. Ames · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>' -->
 <!-- stamp:end -->
 
 ---
 
 # Today's Goals
 
-![bg right:32% w:88%](images/ce414-powerline-least-cost.jpg)
+![bg right:32% w:88%](images/ce414-lab10-power-line.jpg)
 
 - By the end of class you should be able to:
-  - Say what **CCE 414: Engineering Applications of GIS** covers and when it is taught
-  - Name engineering problems GIS is used to solve: **siting**, **routing**, **terrain**, **hydrology**, **remote sensing**
-  - Explain why engineers build **repeatable models** instead of clicking tools one at a time
+  - Say what **CCE 414: Engineering Applications of GIS** covers and how it differs from this course
+  - Explain why every CCE 414 lab is a **ModelBuilder model** rather than a sequence of clicks
+  - Name the engineering questions its labs answer: **siting**, **imagery**, **water**, **surfaces**, **routes**, **networks**
   - Decide whether CCE 414 belongs in your plan of study
 
-<!-- Frame the hour: everything you have done in CCE 114 has been one map, one analysis, one lab. CCE 414 is where those pieces are chained into engineering workflows that answer a design question. -->
+<!-- Frame the hour: everything in CCE 114 has been one map, one analysis, one lab at a time. CCE 414 takes the same skills and chains them into models that answer an engineering design question, and then asks how much the answer depends on the assumptions. The map on the right is the Lab 10 result: a least-cost route for a power line from Spanish Fork Canyon to Bluffdale. -->
 
 ---
 
 # CCE 414 at a Glance
 
-<div class="columns">
-<div>
+![bg right:40% w:92%](images/ce414-lab-collage.jpg)
 
-- **CCE 414 — Engineering Applications of GIS**
-- Offered **every Fall semester**
-- Taught by **Dr. Dan Ames**
-- Builds directly on this class: same spatial data, harder questions
-- **Take it sooner rather than later** if you liked CCE 114, or if you are headed toward **water**, **environment**, or **transportation**
-- It opens doors for internships and research projects
+- **Prerequisites:** CCE 114 (this course) and CCE 270
+- **Software:** **ArcGIS Pro**, not QGIS; the concepts carry straight over
+- **Eleven labs**, each a **ModelBuilder** model, then **Lab 12**: your own project
+- Two lectures a week, plus a reserved **open lab hour**
+- Same textbook: Bolstad's ***GIS Fundamentals***
+- Offered every **Fall** semester
 
-</div>
-<div>
-
-![w:400 center](images/ce414-arcglobe-earth.jpg)
-
-</div>
-</div>
-
-<!-- The 2021 version of this slide said "take it sooner than later if you liked 214" — 214 was the old number for this Geomatics course, now CCE 114. Point out that CCE 414 is listed in the course catalog every Fall, so plan around that. Students who take it early can use GIS in internships and in their capstone. -->
+<!-- The software switch is the thing students ask about. Everything conceptual from CCE 114 (data models, projections, metadata, raster versus vector, buffers and overlays) transfers directly; only the buttons are in different places, and knowing both programs is worth something. Same textbook, so keep your copy. The open lab hour is a second meeting in the computer lab, reserved for the class, where students work on the week's lab with help available. The six maps on the right are example results from Labs 2, 5, 6, 9, 10 and 11. Exams: two midterms in the Testing Center and a final done in ArcGIS Pro at a lab computer. -->
 
 ---
 
-<!-- _class: lead -->
+# You Have Already Started
 
-![bg right:50%](images/ce414-divider-tour.jpg)
+![bg right:42% w:94%](images/ce414-lab01-walmart.jpg)
 
-# The rest of today
+- **Walmart Site Selection** (our Lab 11) is CCE 414's **Lab 1**, rebuilt as one model you can re-run
+- **Cities Near Rivers** (our Week 10 hands-on) is the first example in CCE 414's **ModelBuilder** lecture
+- The **six metadata questions** from this course open nearly every CCE 414 lab
 
-## A tour of what you would actually build in CCE 414
-
-<!-- Everything that follows is real student work or a real lab from CCE 414. Move quickly: the point is breadth, not detail. Invite questions as you go. -->
-
-<!-- Anime-style cartoon generated with gpt-image-2.5-flare, October 2026; prompt in tools/divider-images/week14.json. -->
-
----
-
-# Cartography and Map Making
-
-![h:440 center](images/ce414-map-collage.jpg)
-
-<!-- CCE 414 goes much deeper into cartography than CCE 114 does: projections chosen on purpose, symbology, classification schemes, layout, and map series. You have made a handful of maps this semester; in 414 you make a lot of them, and they get critiqued. -->
-
----
-
-# GPS
-
-![h:450 center](images/ce414-gps-collage.jpg)
-
-<!-- Handheld GPS, phone GPS, and survey-grade receivers. In CCE 414 you collect your own field data with GPS and bring it into the GIS, rather than always downloading someone else's layer. -->
-
----
-
-# Lab: Geocaching and GPS
-
-![bg right:42% w:88%](images/ce414-geocaching-map.jpg)
-
-**Purpose**
-
-- Select several real geocaching sites around campus
-- Compare the published online coordinates with the coordinates you measure with a GPS unit
-- Calculate the error (**RMSE**)
-
-<!-- A field lab. Geocaches are real, published coordinates hidden all over campus and the city. Students walk to them with a GPS receiver, record what the receiver says, and compare against the published location. The deliverable is an error statistic, not just a map: this is where accuracy stops being an abstraction. -->
-
----
-
-# Infrastructure Siting
-
-<div class="columns">
-<div>
-
-![h:420 center](images/ce414-biofuel-siting.jpg)
-
-</div>
-<div>
-
-![h:450 center](images/ce414-celltower-suitability-study.jpg)
-
-</div>
-</div>
-
-<!-- Two examples of the same question: given a set of criteria, where should we put the thing? On the left, suitable sites for biofuel manufacturing plants in Iowa. On the right, a cellular tower suitability study for Bonneville County, Idaho. Both were produced by chaining together the same geoprocessing tools you have been using this semester. The original slide title read "Infrastructure Citing"; the word is siting. -->
-
----
-
-# Cell Tower Site Optimization
-
-![bg right:38% w:82%](images/ce414-celltower-optimization.png)
-
-**Purpose**
-
-- Find areas **suitable for placing cell towers**, combining **raster and vector** data
-- Criteria such as slope, distance to highways, and existing tower density
-- You build this once as a model, then build it again as code, and compare
-
-<!-- The blue area is the suitable zone that falls out of the analysis. Note the ingredients: a DEM (raster) for slope, roads (vector) for access, existing towers (vector) for density. This lab comes back twice more in this deck: once as a ModelBuilder diagram, once as a Python script. -->
-
----
-
-# Power Line Least Cost Path
-
-![bg right:40% w:78%](images/ce414-powerline-least-cost.jpg)
-
-**Purpose**
-
-- Determine a **least cost path** for a transmission line, based on several factors at once:
-  - Distance from cities
-  - Distance to roads
-  - Crossings of bodies of water
-  - Elevation and slope
-
-<!-- A routing problem rather than a siting problem. Every cell in the study area gets a cost, the costs are combined into one surface, and the software finds the cheapest route from A to B across it. The green line is the answer. Ask the class what should be expensive: steep ground, water crossings, private land, sensitive habitat. Same method is used for pipelines, canals, and highway corridors. -->
+<!-- This is the bridge slide. Three things students have just done in CCE 114 are the starting points of CCE 414. The map on the right is the example result of CCE 414's Lab 1: the same Utah County Walmart problem they solved in Lab 11, with the same three criteria (density over 5,000 people per square mile, within 2 miles of a major road, more than 2 miles from an existing store), with the recommended site starred. The Cities Near Rivers select, project, buffer and intersect they ran in QGIS in Week 10 is the worked example in CCE 414's Week 2 ModelBuilder lecture. The metadata infographic in most CCE 414 labs is literally titled "the six questions from CCE 114". -->
 
 ---
 
@@ -164,155 +74,37 @@ Dr. Dan Ames
 
 ![bg right:50%](images/ce414-divider-modeling.jpg)
 
-# Modeling
+# Every Lab Is a Model
 
-## Doing the analysis once, then doing it a hundred times
+## Do the analysis once, then run it a hundred times
 
-<!-- Transition slide. Up to now in CCE 114 you have run tools one at a time. The next few slides are about capturing the whole chain so it can be re-run, audited, and handed to someone else. -->
-
-<!-- Anime-style cartoon generated with gpt-image-2.5-flare, October 2026; prompt in tools/divider-images/week14.json. -->
-
----
-
-# What a geoprocessing model is
-
-<div class="columns">
-<div>
-
-- A **flow chart of tools**: inputs go in, operations run, new information comes out
-- Change one input, re-run, get a new answer, without redoing the clicking
-- It is a **record** of your analysis: someone else can see exactly what you did
-- ESRI calls theirs **ModelBuilder**; in QGIS the same idea is the **Graphical Modeler**
-
-</div>
-<div>
-
-![w:440 center](images/ce414-model-concept.png)
-
-</div>
-</div>
-
-<!-- Blue = your input data. Yellow = a tool. Green = the output that tool creates, which is often the input to the next tool. The little "P" markers are exposed parameters, so the model can be re-run with different inputs. Emphasise reproducibility: an engineering analysis nobody can repeat is not much of an analysis. -->
-
----
-
-# A small model: Bear River
-
-![h:430 center](images/ce414-model-bear-river.jpg)
-
-Select the river → buffer it 200 m → run zonal statistics on a vegetation raster
-
-<!-- Read it left to right. Five boxes, one question: how much vegetation is there within 200 m of the river? Every one of those boxes is a tool you could also run by hand, one at a time, exactly as you have been doing in lab. -->
-
----
-
-# A bigger model: Iowa siting
-
-![h:430 center](images/ce414-model-iowa-siting.jpg)
-
-The front half of the biofuel siting analysis — and this is only half of it
-
-<!-- This is the same idea at the scale of a real project, and it is only the first half of the model. Nobody keeps this straight in their head, and nobody wants to click through it twice. That is the argument for modeling. -->
-
----
-
-# Every box is a tool dialog
-
-![h:490 center](images/ce414-zonal-statistics-dialog.jpg)
-
-<!-- The Zonal Statistics tool from the Bear River model, opened up. Nothing mysterious: a zone layer, a value raster, a statistic, an output. The model just remembers the settings for you and passes the output to the next tool. QGIS has the same tool in the Processing Toolbox. -->
-
----
-
-<!-- _class: lead -->
-
-![bg right:50%](images/ce414-divider-programming.jpg)
-
-# GIS Programming
-
-## When the flow chart is not enough
-
-<!-- Second half of the automation story. Models are great until you need a loop, a condition, or a report — then you write code. -->
+<!-- Transition. In CCE 114 you ran tools one at a time. In CCE 414 the whole chain is captured as a model, so it can be re-run, checked by someone else, and pushed to see which assumptions matter. -->
 
 <!-- Anime-style cartoon generated with gpt-image-2.5-flare, October 2026; prompt in tools/divider-images/week14.json. -->
 
 ---
 
-# Python and the GIS
+# Lab 1: Walmart Site Selection, as a Model
 
-<div class="columns">
-<div>
+![h:360 center](images/ce414-lab01-model.svg)
 
-- **Python**: high-level, general-purpose, object-oriented — the language of GIS automation
-- A GIS **library** gives Python tools, functions, and environments for working with spatial data
-- ESRI's library is **ArcPy**; the open-source equivalent is **PyQGIS**
-- Lets you automate spatial data analysis: loops, conditions, batch runs, custom tools
+- Three branches feed one answer: **population density**, **major roads**, **existing stores**
+- The buffer distances are **parameters**: change a number, click Run, get a new map
 
-</div>
-<div>
-
-![w:555 center](images/ce414-arcpy-snippet.png)
-
-</div>
-</div>
-
-<!-- You already know Python from CCE 170. The new part is that a few import lines give you the entire geoprocessing toolbox as callable functions. The bottom image is the payoff: a script with exposed parameters shows up as an ordinary tool dialog that anyone can run. Screenshots here are ArcGIS/ArcPy from the 2021 deck; the same pattern works in QGIS with PyQGIS and the Processing framework. -->
+<!-- The finished Lab 1 model, exported from ModelBuilder. Top branch: select Utah County, intersect the census tracts, compute density, keep tracts over 5,000 people per square mile. Middle: select major roads and buffer them 2 miles. Bottom: buffer existing Walmarts 2 miles and erase them. Students did exactly this in Lab 11 here, tool by tool. A model is also a record: a reviewer can read what you did without asking you. -->
 
 ---
 
-# A real script becomes a real tool
+# Which Assumption Moves the Answer?
 
-<div class="columns" style="grid-template-columns: 1.4fr 1fr;">
-<div>
+![bg right:42% w:94%](images/ce414-lab10-three-routes.jpg)
 
-![w:660 center](images/ce414-arcpy-script.jpg)
+- Every CCE 414 lab ends with a **sensitivity** step
+- Re-run the model with different settings, tabulate the results, and say which assumptions **drive** the answer
+- On the right, Lab 10: one power line route at **three weights** for following existing lines
+- An engineering answer comes with **"how sure are we?"**
 
-</div>
-<div>
-
-![h:400 center](images/ce414-celltower-tool-dialog.png)
-
-</div>
-</div>
-
-<!-- Left: one function out of a lab script — convert contours to a raster, extract by mask, filter, run map algebra, write out an ASCII grid. Do not read it line by line; the point is that it is a few dozen lines of ordinary Python that run the same analysis every time without a single click. Right: expose the script's inputs as parameters and it shows up as an ordinary tool dialog that a colleague can run without reading any code. -->
-
----
-
-# Same job, two ways
-
-<div class="columns">
-<div>
-
-**Model**
-
-![w:545 center](images/ce414-celltower-model.png)
-
-</div>
-<div>
-
-**Python script**
-
-![w:555 center](images/ce414-celltower-code.png)
-
-</div>
-</div>
-
-<!-- The cell tower siting lab from earlier, built both ways. Students do the model version first, then reproduce it in code, and compare. Ask which one you would rather hand to a client, and which one you would rather change at 11 pm the night before a deadline. Neither answer is wrong: the model is readable, the script is flexible. -->
-
----
-
-# Atlas Creation with Python
-
-![bg right:38% w:78%](images/ce414-atlasmaker-dialog.png)
-
-**Purpose**
-
-- Use Python to automate a **repetitive** GIS process
-- Produce a PDF map for **every county** in a polygon shapefile, from one template
-- One script, 29 maps, consistent symbology on all of them
-
-<!-- The classic argument for scripting. Making one county map is a five-minute job; making one for every county in Utah by hand is a lost afternoon and an inconsistent product. The script takes a shapefile, an attribute column for the names, and a template layer, and loops. -->
+<!-- This is the habit CCE 414 is really trying to build. Lab 1 varies the three Walmart criteria; Lab 4 varies slope, road distance and tower density; Lab 5 varies the stream threshold; Lab 10 varies the weights in the cost surface. A model makes this cheap: each run is a number typed into a dialog. Ask the class which they would trust more, one map, or one map plus a table showing it barely moves when the assumptions change. -->
 
 ---
 
@@ -320,47 +112,47 @@ The front half of the biofuel siting analysis — and this is only half of it
 
 ![bg right:50%](images/ce414-divider-imagery.jpg)
 
-# Imagery and Remote Sensing
+# Imagery
 
-<!-- Third theme: getting information out of pictures of the earth. -->
+## Pictures of the earth as data
+
+<!-- First theme: treating an image as numbers you can compute with, and putting an image with no coordinates onto the map. -->
 
 <!-- Anime-style cartoon generated with gpt-image-2.5-flare, October 2026; prompt in tools/divider-images/week14.json. -->
 
 ---
 
-# Satellite and Airplane Imagery
+# Lab 2: NDVI
 
-![h:450 center](images/ce414-aerial-imagery.jpg)
+![bg right:45% w:94%](images/ce414-lab02-ndvi.jpg)
 
-<!-- Aerial imagery flown for a project, with survey control points marked, being fitted onto a satellite basemap. In CCE 414 you work with imagery as data: resolution, bands, control points, and accuracy, not just a pretty backdrop. -->
+- Where is the **irrigated cropland** in Utah County?
+- Combine the **red** and **near-infrared** bands of a Landsat scene with **map algebra**: (NIR − Red) / (NIR + Red)
+- Healthy plants reflect near-infrared strongly, so they light up
+- Classify at a **threshold** (0.4), then test how the answer moves with it
 
----
-
-# Lab: Fun with Old Maps
-
-![bg right:45% w:92%](images/ce414-old-map-georeference.jpg)
-
-**Purpose**
-
-- Research **old maps** of a place and identify what has changed since
-- Learn to **georeference** an image that has no spatial location of its own
-- Stretch a historical map onto real-world coordinates and digitize from it
-
-<!-- A favorite lab. You pick a historical map — a city plan, a fire insurance map, an old survey — and pin it to the modern world by matching identifiable points. Then you can digitize the old street grid, the old shoreline, the old channel, and measure how much has moved. Engineers do this for real when tracking channel migration, buried infrastructure, and historical land use. -->
+<!-- From a Landsat 8 scene acquired July 12, 2025. The lecture behind it covers what a cell stores, the rule of map algebra (same cell in, same cell out), and why integer division ruins a ratio. The small red box on the map is near Elberta, where center-pivot fields show up as green circles. Students who liked our raster week will like this lab. -->
 
 ---
 
-# Lab: Remote Sensing NDVI Calculator
+# Lab 3: Georectifying Historic Maps
 
-![bg right:38% w:72%](images/ce414-ndvi-utah-county.jpg)
+<div class="columns" style="grid-template-columns: 1.3fr 1fr;">
+<div>
 
-**Purpose**
+![w:620 center](images/ce414-lab03-luxembourg.jpg)
 
-- Determine where the **vegetation and farmland** is in Utah County
-- Combine satellite bands with map algebra to compute **NDVI**
-- The first lab that treats a raster image as **numbers**, not a picture
+</div>
+<div>
 
-<!-- NDVI, the Normalized Difference Vegetation Index, is computed from the red and near-infrared bands: healthy vegetation reflects near-infrared strongly. Green in this image is vegetation. It is a good first taste of band math, and it leads straight into agriculture, drought, and land cover change work. -->
+- Pick an **old map**, pin it to the modern world with **control points**, then **digitize** what has changed
+- **Spread** beats number: points in one corner fit that corner only
+- A small **RMS error** proves less than it seems
+
+</div>
+</div>
+
+<!-- The example is an old map of Luxembourg, georectified onto modern imagery, with the roads that are missing from the old map digitized in red. Students choose their own historic sheet. The lecture's point that sticks: a low RMS error only tells you the control points agree with each other, not that the map is right, so the lab adds an independent check. Engineers do this for real with old surveys, fire insurance maps, and channel migration. -->
 
 ---
 
@@ -368,89 +160,182 @@ The front half of the biofuel siting analysis — and this is only half of it
 
 ![bg right:50%](images/ce414-divider-terrain.jpg)
 
-# Terrain Analysis
+# Terrain and Water
 
 ## Everything you can get from a DEM
 
-<!-- Fourth theme, and the one closest to civil engineering practice: elevation data, and the derived surfaces that come out of it. -->
+<!-- Second theme, and the one closest to civil engineering practice: elevation data and what flows over it. -->
 
 <!-- Anime-style cartoon generated with gpt-image-2.5-flare, October 2026; prompt in tools/divider-images/week14.json. -->
 
 ---
 
-![bg contain](images/ce414-terrain-analysis-maps.jpg)
+# Lab 4: Cell Phone Tower Placement
 
-<!-- Two finished student maps. Left: 22 watersheds delineated for Rock Canyon in Provo, from USGS DEM data and USGS stream data. Right: an avalanche hazard map for the Snowbird area in Alta, built from slope, aspect, and elevation. Both started as a bare grid of elevation values. -->
+![bg right:45% w:94%](images/ce414-lab04-cell-towers.jpg)
 
----
+- Where in Utah County should the next **cell tower** go?
+- **Slope** from a DEM: under 5°
+- Within **1 km** of a major highway
+- Where existing towers are thin: **kernel density** under 20 per 10,000 km²
+- Then **check the result against imagery**: one candidate zone is on Utah Lake
 
-# Lab: Calculating Butte Volume
-
-![bg right:45% w:92%](images/ce414-butte-volume.jpg)
-
-**Purpose**
-
-- Using **elevation data** and a geoprocessing model, determine the **volume** of this land formation
-- Define a base surface, subtract, and sum the difference over every cell
-- The same arithmetic as a cut-and-fill estimate
-
-<!-- This is an earthwork problem wearing a geology hat. Pick a base elevation, subtract the DEM from it inside the outlined boundary, multiply by cell area, and sum. If you can do it for a butte, you can do it for a stockpile, a landfill, a reservoir, or a road cut. -->
+<!-- Raster and vector together: a DEM for slope, highways for access, the federal tower database for density. The orange areas are where all three criteria hold; the star is the recommended site in Goshen Valley. The check-it step is the lesson: the model happily recommends the surface of Utah Lake, because the lake is flat and near a highway. A model is only as good as the person who looks at its answer. -->
 
 ---
 
-# Lab: Avalanche Risk Management
+# Lab 5: Watershed Delineation
 
-![bg right:42% w:90%](images/ce414-avalanche-risk.jpg)
+<div class="columns" style="grid-template-columns: 1.15fr 1fr;">
+<div>
 
-**Purpose**
+![w:560 center](images/ce414-lab05-rock-canyon.jpg)
 
-- Analyze **avalanche risk** using elevation data
-- Run **three different analyses** on the same DEM: slope, aspect, and elevation band
-- **Recombine** the three results into a single risk classification
+</div>
+<div>
 
-<!-- Snowbird and Alta. Avalanches release on particular slopes, at particular aspects, above particular elevations. Each criterion is easy on its own; the interesting engineering is in reclassifying each one to a common scale and combining them. This is exactly the same overlay logic as the siting labs, applied to a hazard. -->
+- **Rock Canyon**, above the trailhead in Provo
+- **Fill → flow direction → flow accumulation → streams → watershed**
+- A watershed is always the watershed **of a pour point**
+- The stream **threshold** is a choice; the lab tests it
 
----
+</div>
+</div>
 
-# Lab: Watershed Hydrology
-
-![bg right:42% w:90%](images/ce414-rock-canyon-watershed.jpg)
-
-**Purpose**
-
-- Derive **watershed boundaries** and **stream networks** from elevation data
-- The first lab whose model produces **two** output datasets at once
-- Rock Canyon, Provo: the streams and the basin, both from a bare grid of elevations
-
-<!-- The map on the right is the output: the Rock Canyon basin outline and the stream network inside it, neither of which was in the input data. Everything came out of the DEM. This is the workflow behind almost every hydrologic model you will ever run. The next slide shows the model that produced it. -->
+<!-- Everything on this map came out of a bare grid of elevations: the yellow basin, the stream network, and one subwatershed per stream link. The lecture works the D8 method by hand on a five-by-five patch before the software does it. This is the workflow behind nearly every hydrologic model students will meet in water resources courses. -->
 
 ---
 
-![bg contain](images/ce414-watershed-model.png)
+# Lab 6: Lake Depth Explorer
 
-<!-- The watershed model, left to right: mosaic the four DEM tiles, fill the sinks, compute flow direction, compute flow accumulation, threshold the accumulation with the raster calculator to get streams, convert those to a polyline, turn vertices into points, and delineate watersheds. The two outputs are the stream network (Polyline_RockcanyonStreams1) and the watershed polygons (Rock_Canyon_Watersheds1). Point out how many steps there are, and ask how anyone would repeat this by hand next semester on a different canyon. -->
+![bg right:42% w:92%](images/ce414-lab06-lake-powell.jpg)
+
+- **Lake Powell**: what shape is the lake at every water level?
+- The model **loops**: 3,500 to 3,700 ft, one shoreline per step
+- Builds an **elevation–area–volume** table, the way reservoir operators think
+- One foot of level is not one foot of lake
+
+<!-- The first lab that uses iteration in ModelBuilder: a For loop runs the same few tools at every level and collects a shoreline each time. The dark blue is the lowest level, near Glen Canyon Dam; the lightest blue is the highest. The lecture covers how lake bottoms are measured and why a lake level needs a vertical datum. Each student also runs the model at five levels of their own, from their BYU ID. -->
 
 ---
 
-# 3D Analysis and Visualization
+# Lab 7: Flood Mapping with HAND
 
-![h:490 center](images/ce414-3d-visualization.jpg)
+<div class="columns" style="grid-template-columns: 1.2fr 1fr;">
+<div>
 
-<!-- Draping imagery on a globe, profiling a TIN surface along a line, a contaminant plume rendered in three dimensions with well logs, and a TIN previewed as a 3D surface. CCE 414 spends time on the third dimension: surfaces, profiles, line of sight, and volumes. These are ArcGIS screenshots from the 2021 deck. -->
+![w:580 center](images/ce414-lab07-provo-flood.jpg)
+
+</div>
+<div>
+
+- How far does the **Provo River** reach in a 10- to 500-year flood?
+- A river is **not a bathtub**: the water surface slopes downstream
+- **HAND**, height above nearest drainage, measures each cell against *its own* stream
+- Compare with FEMA's floodplain, and count the **buildings** reached
+
+</div>
+</div>
+
+<!-- The map is the lower Provo River from Utah Lake upstream through Provo: the blue areas are the modeled floods, the dashed orange outline is FEMA's 1-percent-annual-chance floodplain, and the pink triangle is the USGS gage. The lecture's opening picture is a flat bathtub level along the river's long profile: one level floods the low end and misses the high end. HAND reuses Lab 5's chain plus one more tool, Flow Distance. Flows come from FEMA's published flood study and the USGS gage at Provo; each student also maps a flow of their own. -->
 
 ---
 
-# Should you take CCE 414?
+<!-- _class: lead -->
+
+![bg right:50%](images/ce414-divider-tour.jpg)
+
+# Surfaces, Routes, and Networks
+
+## Rebuilding a mountain, weighing a butte, routing a line
+
+<!-- Third theme: building surfaces from samples, measuring volumes, and finding the best path across a surface or along a road network. -->
+
+<!-- Anime-style cartoon generated with gpt-image-2.5-flare, October 2026; prompt in tools/divider-images/week14.json. -->
+
+---
+
+# Lab 8: Interpolation Explorer
+
+![h:390 center](images/ce414-lab08-interpolation.png)
+
+Rebuild **Y Mountain** from 2,500 sample points three ways (**Thiessen**, **IDW**, **kriging**), then measure each one's error as an **RMSE**
+
+<!-- The top row is the true DEM and the three interpolated surfaces; the bottom row is the error of each, red too high and blue too low. With 2,500 points kriging comes closest: RMSE 28.29 m for Thiessen, 20.71 m for IDW, 14.46 m for kriging. The lecture covers sampling designs, why closer points count more, and what the semivariogram does. The real lesson: you can only measure the error because the truth is known here; in practice you are interpolating exactly because it is not. -->
+
+---
+
+# Lab 9: Big Southern Butte
+
+![bg right:42% w:92%](images/ce414-lab09-butte-height.jpg)
+
+- How much **volume** is in a volcanic dome in Idaho?
+- Rebuild the **plain beneath it** from points around the edge, subtract, and sum: **height × cell area**
+- About **5.1 km³**, and the **base surface** is the biggest choice in the answer
+- The same arithmetic as a **cut-and-fill** estimate
+
+<!-- An earthwork problem wearing a geology hat. The lecture pairs it with cut and fill: existing versus design surface, balance grade, average end area for roads. If you can do it for a butte, you can do it for a stockpile, a landfill, a reservoir, or a road cut. The colors are the height of the butte above the rebuilt plain. -->
+
+---
+
+# Lab 10: Least Cost Path
+
+![bg right:42% w:92%](images/ce414-lab10-power-line.jpg)
+
+- Route a **high-voltage power line** from Spanish Fork Canyon to Bluffdale
+- Build a **cost surface**: slope, roads, cities, existing lines
+- Lakes and marshes are **barriers**
+- **Distance Accumulation** and **Optimal Path As Line** find the cheapest route: about 56 km
+- Then change the **weights** and watch it move
+
+<!-- A routing problem rather than a siting problem. Every cell gets a cost, the costs are combined into one surface, and the software finds the cheapest route across it. The red line is the baseline route, 55.72 km. Ask the class what should be expensive: steep ground, water, towns, sensitive habitat. The same method is used for pipelines, canals, and highway corridors. -->
+
+---
+
+# Lab 11: Fire Response Coverage
+
+<div class="columns">
+<div>
+
+![w:440 center](images/ce414-lab11-network.jpg)
+
+</div>
+<div>
+
+![w:440 center](images/ce414-lab11-crow.jpg)
+
+</div>
+</div>
+
+Who in Utah County lives more than **four minutes** from a fire station? Along the **road network** (left), about 57 % of residents; by **straight-line** buffer (right), under 4 %
+
+<!-- A network analysis: a road network with drive times on every segment, a service area around each of the 42 stations, and census blocks counted inside and outside. Orange is the population outside four minutes. The punch line is the comparison: the same four minutes as a straight-line buffer leaves out 23,203 people; along the roads it is 379,054. How you measure distance changes the answer by a factor of more than ten. -->
+
+---
+
+# Lab 12: Choose Your Own Adventure
+
+![bg right:40% w:90%](images/ce414-lab12-question-data-recipe.svg)
+
+- Labs 1 to 11 hand you the **question**, the **data**, and the **recipe**
+- Lab 12 takes all three away: **your** question, **your** data, **your** model
+- Must use **raster and vector** data, a **ModelBuilder** model, and a finished map
+- You submit a five-minute **training video** that teaches your model, not a presentation
+
+<!-- The same idea as Lab 12 in this course, one level up. Students write the recipe themselves and then teach it on video, which is how analysis gets handed over in practice. It is individual, not a team project. -->
+
+---
+
+# Should You Take CCE 414?
 
 <div class="columns">
 <div>
 
 **Take it if you**
 
-- Enjoyed the analysis half of CCE 114
-- Are headed toward **water resources**, **environmental**, or **transportation**
-- Want a skill that shows up on internship postings
-- Like the idea of automating work with Python
+- Enjoyed the **analysis** weeks of CCE 114
+- Are headed toward **water resources**, **environmental**, or **transportation** work
+- Want **ArcGIS Pro** and ModelBuilder on your résumé
 
 </div>
 <div>
@@ -459,26 +344,26 @@ The front half of the biofuel siting analysis — and this is only half of it
 
 **What you get out of it**
 
-- Siting, routing, terrain, hydrology, and remote sensing workflows
-- Modeling and scripting, so your analysis is repeatable
-- A portfolio of maps and models to show an employer
+- Siting, imagery, watershed, flood, volume, routing, and network workflows
+- Models you can re-run and defend
+- A portfolio of maps to show an employer
 
 </div>
 </div>
 
-<!-- Land the plane. This is the course that turns "I have used GIS" into "I can build a GIS analysis". Encourage students to talk to you in office hours if they are unsure how it fits their plan of study. -->
+<!-- Land the plane. This is the course that turns "I have used GIS" into "I can build a GIS analysis and say how much to trust it". Encourage students to talk to you in office hours if they are unsure how it fits their plan of study. -->
 
 ---
 
-# Missed class, or want it again?
+# Want to See More?
 
 ![bg right:36% w:94%](images/ce414-watch-recording.jpg)
 
-- Last year's recording of this same lecture: <a href="https://youtu.be/RIzy0JRB8VI" target="_blank">youtu.be/RIzy0JRB8VI</a>
+- Every CCE 414 lab and lecture is public: <a href="https://byu-hydroinformatics.github.io/ce414-gis-applications/" target="_blank">byu-hydroinformatics.github.io/ce414-gis-applications</a>
 - Course description and prerequisites: the BYU course catalog entry for **CCE 414**
 - Still not sure? Bring your plan of study to office hours: [calendly.com/dan-ames/office-hours](https://calendly.com/dan-ames/office-hours)
 
-<!-- Post the recording link on Learning Suite as well for anyone who is out sick. It is the prior-year version of this lecture and covers the same material. -->
+<!-- The CCE 414 site is the real course: every lab page, with its data and its example maps, and every lecture deck. Students who are curious can read Lab 1 tonight and recognize it as our Lab 11. The prior-year recording of this lecture was dropped in the November 30, 2026 rebuild: it showed the 2021 version of the course (ArcMap, Python scripting labs) and no longer matches what CCE 414 teaches. -->
 
 ---
 
@@ -493,4 +378,4 @@ The front half of the biofuel siting analysis — and this is only half of it
 
 <!-- This deck is given on Tuesday of Week 14, before a Lab 12 work session, so this slide points at this week's deadlines. Updated 2026-11-17: it still listed Lab 10 and Week 12 from the deck's old place in the schedule. -->
 
-<!-- Conversion notes (2026-09-02): source "14 - Intro to Engineering Applications of GIS CEEn 414.pptx" (2021), 21 slides, no hidden slides, no speaker notes in the source (all notes here are new). CEEn 414 renamed to CCE 414 throughout; the source's "if you liked 214" now reads "if you liked CCE 114". Source slide 9 ("ArcGIS ModelBuilder") and slide 10-11 ("ArcPy and Python") were kept as descriptions of CCE 414 content but reworded to name the QGIS equivalents (Graphical Modeler, PyQGIS) alongside the ESRI ones. Source slide title "Infrastructure Citing" corrected to "Siting". ArcGIS screenshots kept and flagged for a possible re-shoot: ce414-zonal-statistics-dialog.jpg, ce414-celltower-tool-dialog.png, ce414-arcpy-snippet.png, ce414-arcpy-script.jpg, ce414-celltower-model.png, ce414-celltower-code.png, ce414-atlasmaker-dialog.png, ce414-model-concept.png, ce414-model-iowa-siting.jpg, ce414-model-bear-river.jpg, ce414-watershed-model.png, ce414-3d-visualization.jpg (ArcMap/ArcCatalog/ArcGlobe windows), ce414-arcglobe-earth.jpg (cropped from an ArcGlobe view), and the ArcGIS credit lines inside ce414-terrain-analysis-maps.jpg. No source slide was dropped: all 21 became slides here, with the source "Modeling" slide split into three (concept, Bear River model, Iowa model) and the source "Watershed Hydrology" slide split into two (purpose + map, then the full model diagram); new slides added for goals, course facts, section leads, "Should you take CCE 414?", the prior-year recording, and Before Next Class. TODO: confirm which software CCE 414 uses this year (the 2021 screenshots are ArcGIS 10 / ArcMap, not ArcGIS Pro) and whether the geocaching, old maps, NDVI, butte volume, avalanche, and atlas labs are still in the syllabus. TODO: confirm the Learning Suite reading and quiz for this week; this deck has no textbook chapter of its own. -->
+<!-- Conversion notes (2026-09-02): source "14 - Intro to Engineering Applications of GIS CEEn 414.pptx" (2021). Rebuilt 2026-11-30 from the Fall 2026 CE 414 course site (repo BYU-Hydroinformatics/ce414-gis-applications), replacing the 2021 tour, which described ArcMap-era labs that are no longer taught (geocaching and GPS RMSE, atlas creation and the ArcPy scripting labs, avalanche risk, the Bear River and Iowa biofuel models, 3D visualization). The tour now follows the eleven Fall 2026 labs plus Lab 12, grouped as modeling, imagery, terrain and water, and surfaces, routes and networks; concepts on each slide come from the matching CE 414 lecture's goals. Every lab map is that lab's own example result from its page on the CE 414 site, cropped to the map frame (ArcGIS Pro 3.7.1 output; the lab pages say what was measured and how); the Lab 1 model diagram is copied unchanged from the Lab 1 page and the question-data-recipe figure from the CE 414 Week 12 deck; the Lab 8 figure is the top of its comparison sheet. Figures quoted (5,000 per sq mi and 2 mi; under 5 degrees, 1 km, 20 towers per 10,000 km2; 0.4 and July 12, 2025; 3,500 to 3,700 ft; RMSE 28.29, 20.71 and 14.46 m; 5.1 km3; 55.72 km; 379,054 and 23,203 people) were checked against the lab pages on 2026-11-30. "Offered every Fall" is carried over from the 2021 deck and was not re-verified. ArcGIS screenshots are intentional here: CE 414 uses ArcGIS Pro. -->
