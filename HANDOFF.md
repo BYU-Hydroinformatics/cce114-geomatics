@@ -54,8 +54,9 @@ preview, and Before Next Class slides, and with software wording updated from Ar
 | 10 | Raster Analysis and Map Algebra | | |
 | 12 | Finding Spatial Data and Web Services | | |
 
-All ArcMap screenshots in those decks were replaced with QGIS 3.44 captures today, except in the
-Day 21 deck, which describes CCE 414 and keeps its ArcGIS 10 screenshots on purpose.
+All ArcMap screenshots in those decks were replaced with QGIS 3.44 captures today. The Day 21 deck, which describes CCE 414, kept its ArcGIS 10 screenshots until it
+was rebuilt on 2026-11-30 around the Fall 2026 course; it now shows example maps from the CE 414
+site and has no ArcMap screenshots left.
 
 **Thursday hands-on run sheets and Tuesday activities (2026-09-02, evening).** Originally built as
 `docs/hands-on/`, one run sheet per Thursday for Weeks 2 to 12 (goal, prep checklist, 50-minute plan,
@@ -342,8 +343,10 @@ Collected from the conversion notes at the end of each deck (search for `Convers
   pitch; Week 7's run sheet, which named Isabel, was retired on 2026-10-09. Those names go stale every semester and a substitute cannot act on them. Consider
   rewording to the role. Week 3's mention went on 2026-09-17 when that page was rewritten for
   students to read during class.
-- **Day 21:** confirm what software CCE 414 uses now and whether its lab list is current; then
-  decide whether to keep the ArcGIS 10 screenshots.
+- **Day 21 (resolved 2026-11-30):** the deck was rebuilt from the Fall 2026 CE 414 site. It tours
+  the eleven current labs plus Lab 12 with each lab's own example map, and the 2021 ArcGIS 10
+  screenshots are gone. Taught from on 2026-12-01. Recheck the lab list against the CE 414 site
+  each semester.
 - **Day 7:** the Air Force One activity distances are from the 2021 classroom; re-measure.
 - **Day 6:** the worked signal-delay example keeps the source's numbers, which are not GPS-scale;
   a sanity-check callout was added. Decide whether to change the example.
