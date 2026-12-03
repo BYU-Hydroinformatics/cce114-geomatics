@@ -18,7 +18,7 @@
 
 ## :material-account-group: In-Class Practice
 
-- **Tuesday** — **Final Exam Review.** Final exam review; the exam itself is given during finals week in the university-scheduled slot for this class, in the regular classroom (exact date and time on Learning Suite). The final is a practical, hands-on exam in QGIS; AI tools are not permitted.
+- **Tuesday** — **Final Exam Review.** Final exam review; the exam itself is given during finals week in the university-scheduled slot for this class, in the regular classroom (exact date and time on Learning Suite). The final is a practical, hands-on exam in QGIS; AI may help you work out an approach but may not run QGIS or write your work for you.
 - **Thursday** — **Last Day of Class.** Final exam study session or wrap-up; in some semesters this is a university reading day with no class.
 
 </div>

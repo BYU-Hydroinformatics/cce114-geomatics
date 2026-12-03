@@ -4,9 +4,9 @@
 > **If you read nothing else, read this:**
 > - **Use AI to learn.** We encourage full, active, healthy use of AI in this course — for studying, troubleshooting QGIS, and improving your work.
 > - **Always disclose it.** Every time AI helps with something you turn in, say so — briefly and specifically.
-> - **Own your work.** You personally do the hands-on QGIS work and field data collection, and AI is **not permitted** during the Concepts Exams or the Final Exam.
+> - **Own your work.** You personally do the hands-on QGIS work and field data collection, AI is **not permitted** during the Concepts Exams, and on the Final Exam it may help you think but may not do the work for you.
 
-We absolutely encourage full and active, healthy use of Artificial Intelligence tools to boost your learning. Use of AI should *always* be disclosed. AI tools will be *unavailable* during the Final Exam and Concepts (Mid-term) exams.
+We absolutely encourage full and active, healthy use of Artificial Intelligence tools to boost your learning. Use of AI should *always* be disclosed. AI tools will be *unavailable* during the Concepts (Mid-term) exams and limited during the Final Exam, as described below.
 
 **How to disclose:** one line at the end of your submission is enough. For example: *"AI disclosure: used ChatGPT to debug a CRS error and tighten my conclusion paragraph."* Specific beats long. If you didn't use AI, you don't need to say anything.
 
@@ -48,7 +48,7 @@ This assignment is explicitly designed around AI-assisted development — use AI
 AI tools are **not permitted** during these exams. Prepare using AI beforehand as much as you like (practice questions, concept review), but the exam itself must be completed without AI assistance.
 
 ## 10. Final Exam
-AI tools are **not permitted** during the exam. Use AI freely in your studying and preparation beforehand.
+You may use AI during the exam to help you figure out how to solve the problem, for example to ask how a QGIS tool works or what approach fits a step. You may **not** use AI to run the GIS software for you or to write anything you turn in. Do not paste the whole exam into an AI tool: it will give you an answer, but it will be the wrong answer. Use AI freely in your studying and preparation beforehand.
 
 ## 11. Course Evaluation
 AI use is not applicable to this category.

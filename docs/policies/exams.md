@@ -29,8 +29,9 @@ review session.
 
 - Exams cover concepts from quizzes, readings, and lectures, as well as hands-on practical testing
   using GIS software.
-- **AI tools are not permitted** during the Concepts Exams or the Final Exam. See the
-  [AI Use Policy](ai-policy.md).
+- **AI tools are not permitted** during the Concepts Exams. On the Final Exam you may use AI to
+  help you figure out how to solve the problem, but not to run the GIS software for you or to
+  write anything you turn in. See the [AI Use Policy](ai-policy.md).
 - The open-book reading quizzes are your best preparation: the same concepts reappear on the
   exams, where the book and notes are not available.
 - Accommodations: if you have a disability that affects test-taking, contact the University
