@@ -238,18 +238,41 @@ Submit a PDF file that contains:
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. Use this as a guide to ensure you include all required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. Other times, points are awarded on a scale based on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Provide the requested data table: Table with your 3 chosen datasets and each required point of information *(3 pts)* | /3 |
-| Present a complete and thoughtful introductory paragraph: Your complete question *(5 pts)* A brief explanation of how each dataset is relevant and will be used *(2 pts)* | /7 |
-| Create and include the required map layout: Basemap layer is visible *(1 pt)* All three datasets are clearly displayed *(6 pts)* All required cartographic elements *(6 pts \- see previous labs for details)* | /13 |
-| Provide a complete and thoughtful conclusion paragraph: Your process sufficiently answers your question, and/or produces a hypothesis for further analysis *(7 pts)* | /7 |
+| Requirement | Points |
+| --- | --- |
+| **Data table** | **/3** |
+| The table has one row for each of your three datasets, each with its dataset name | 0.5 |
+| Download size is given for all three, either a size or “not listed” | 0.5 |
+| Geometry type (point, line, polygon, or raster) is given for all three | 0.5 |
+| Source is given for all three: the organization that made the data | 0.5 |
+| Access methods are listed for all three, naming the file formats where a download is offered | 0.5 |
+| The method you used is marked for all three, and it is the web service (or the Open SGID database from the backup method) | 0.5 |
+| **Introductory paragraph** | **/7** |
+| Your question is written out as a single question | 1 |
+| The question is one a map can answer: it asks where something is, how close two things are, or whether two patterns line up. Full credit: the question names what is being compared and where; 1 point if it is mappable but too vague to reach a conclusion | 2 |
+| All three datasets are named in the paragraph | 1 |
+| For each dataset, the paragraph says how that dataset will be used to answer the question (1 point per dataset) | 3 |
+| **Map layout** | **/13** |
+| A basemap is visible under the data | 1 |
+| All three datasets from your data table are visible on the map (1 point per dataset) | 3 |
+| Symbology is changed from the QGIS defaults so the three layers can be told apart from each other and from the basemap. Full credit: all three; 1 point if one layer is still default or cannot be distinguished | 2 |
+| Legend entries have readable names, not raw service names with underscores or dates | 1 |
+| Title that says what the map is about | 1 |
+| Legend that includes all three datasets | 1 |
+| North arrow | 1 |
+| Scale bar | 1 |
+| Neatline around the page | 1 |
+| Citations text that names the basemap and the source of each dataset, with your name, section, and lab number | 1 |
+| **Conclusion paragraph** | **/7** |
+| Names the datasets you used | 1 |
+| States the purpose your final map serves (a kind of use, such as those listed in step 23) | 1 |
+| Returns to the question from your introduction and either answers it directly or says plainly that the map did not settle it. Full credit: the answer or the negative result is stated in a sentence a reader could quote; 1 point if it is only implied | 2 |
+| Backs that up with something specific that can be seen on your layout, such as a named place, a pattern, or a distance. Full credit: the grader can find it on the map; 1 point if the support is general and not tied to the map | 2 |
+| Follows through: if the map answered the question, the answer agrees with what the layout shows; if it did not, the paragraph names the data you would need next | 1 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

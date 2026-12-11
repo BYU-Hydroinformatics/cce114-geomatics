@@ -66,18 +66,21 @@ The report is a brief technical document, not an essay: **4 to 5 pages**, mostly
 discussion. It must include at least:
 
 * A **cover page**.
-* A **problem statement:** what you are siting, where, and why.
+* A **problem statement:** what you are siting, where, why, and your siting criteria, each as a
+  number and a unit.
 * A **description of all the data** you used: every layer, where it came from, and its projection.
 * A **workflow diagram** (layers as rectangles, tools as ovals), or at least a bullet list of your
   analysis steps in order. The diagram is worth the most points of any single item.
-* **Two maps** with all the required elements, described below.
-* A **discussion of your results**, ending with your **recommendation**: the site you would choose
-  and why it won.
+* **Maps:** at least three intermediate pictures and one final results map, with all the required
+  elements, described below.
+* A **discussion of your results**, including one limitation of your data or method and ending
+  with your **recommendation**: the one site you would choose and why it won.
 
 ## **What to Include in Your Maps**
 
-* One or more maps or screenshots of your **input data, intermediate data and processing steps**,
-  showing the "in-between" layers you made on the way to the final map. These are where most of
+* At least **three** maps or screenshots of your **input data, intermediate data and processing
+  steps**, each with a caption saying which step it shows. They show the "in-between" layers you
+  made on the way to the final map. These are where most of
   the grade separation happens: a single beautiful final map with no evidence of the processing is
   not a complete submission. Screenshots of the QGIS map canvas are fine for these, and be liberal:
   more screenshots of your work are better than fewer.
@@ -96,15 +99,55 @@ discussion. It must include at least:
 
 ## **Grading Rubric (60 points)**
 
-| Item | Points |
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your
+report or it is not. A line worth more can earn partial credit, and the line says what full credit
+takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make
+sure your report shows it.
+
+| Requirement | Points |
 | --- | --- |
-| Problem statement | 5 |
-| Data description | 5 |
-| Workflow diagram | 15 |
-| Maps | 15 |
-| Appropriate, working analysis | 10 |
-| Write-up | 10 |
-| **Total** | **60** |
+| **Problem statement** | **/5** |
+| Names what you are siting and your one Utah county (not Utah County) | 1 |
+| Says in a sentence or two why the facility is needed there | 1 |
+| Lists at least three siting criteria, each as a number and a unit a computer can check. Full credit when every criterion is checkable; half when some are vague ("close to roads") | 3 |
+| **Data description** | **/5** |
+| At least four datasets, each one used by a criterion (0.5 each) | 2 |
+| The source is named for every layer; a layer you digitized says so | 1.5 |
+| The coordinate system is given for every layer | 1.5 |
+| **Workflow diagram** | **/15** |
+| Drawn as a diagram: layers as rectangles, tools as ovals, arrows between them. An ordered bullet list in place of a diagram earns 1 | 3 |
+| Every layer in your data description appears in the diagram by name | 3 |
+| Every tool is named as the QGIS tool you ran, with its key setting (the buffer distance, the expression, the overlay type) | 3 |
+| Every criterion in your problem statement is carried out by a step in the diagram | 3 |
+| The steps run in an order that works, end in one final candidate layer, and match the layers shown in your maps | 3 |
+| **Maps** | **/15** |
+| At least three intermediate results shown as maps or screenshots, such as a buffer, a selection and an overlay (1 each) | 3 |
+| Each intermediate picture has a caption saying which step it shows | 1 |
+| A final results map made in Print Layout that shows the candidate area and your selected site or sites | 2 |
+| Final map has a title that says what was sited and where | 0.5 |
+| Final map has a legend with readable layer names, not file names | 0.5 |
+| Final map has a scale bar | 0.5 |
+| Final map has a north arrow | 0.5 |
+| Final map has a neatline | 0.5 |
+| Final map names its data sources | 0.5 |
+| Final map names its projection | 0.5 |
+| At least one inset map zoomed to your selected site or sites | 2 |
+| A point marker on each selected site | 1.5 |
+| The county boundary or a basemap gives the final map context | 1 |
+| Labels and legend text are readable at page size | 1 |
+| **Appropriate, working analysis** | **/10** |
+| Layers are in a projected coordinate system measured in meters before any distance tool runs, and the report says which one | 2 |
+| Each criterion is applied with the number stated in your problem statement | 3 |
+| The criteria are combined with overlay tools into one candidate layer, not judged by eye | 3 |
+| Your selected site lies inside the candidate area and the maps show it meeting every criterion | 2 |
+| **Write-up** | **/10** |
+| A cover page with a title, your name and the date | 1 |
+| A discussion of results of at least a paragraph: what the analysis produced, such as how much area or how many candidate sites remained | 3 |
+| A recommendation that names one site and gives reasons tied to your criteria | 3 |
+| One limitation of your data or method, stated plainly | 1 |
+| 4 to 5 pages, with a heading for each required section | 1 |
+| Written in complete sentences, with no leftover template or rubric text | 1 |
+| **Total** | **/60** |
 
 ## **Getting Help**
 

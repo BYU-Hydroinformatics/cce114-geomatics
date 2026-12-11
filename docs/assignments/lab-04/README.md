@@ -234,22 +234,54 @@ To complete this lab, you must submit a **PDF file** that contains the following
 
 1. Your name, date, class section, and lab assignment number  
 2. Your final, polished map layout exported as a PDF, showing the corrected municipal assets  
-3. Your BEFORE and AFTER screenshots of the canal stretch you realigned with the Vertex Tool  
-4. A screenshot of your Culverts attribute table showing every row, with the Waterway and Road columns filled in and the feature count visible in the window's title bar. Below it, name the road and waterway for one culvert you mapped, and write one sentence on how you knew a culvert belonged there rather than a bridge  
-5. The grading rubric below, filled in with your self-evaluation
+3. Your BEFORE and AFTER screenshots of the canal stretch you realigned with the Vertex Tool, with the approximate length of the stretch in meters stated below them  
+4. A screenshot of the Temple\_Footprint attribute table and one of the Parking\_Lot attribute table, each showing the area field  
+5. A screenshot of your Culverts attribute table showing every row, with the Waterway and Road columns filled in and the feature count visible in the window's title bar. Below it, name the road and waterway for one culvert you mapped, and write one sentence on how you knew a culvert belonged there rather than a bridge  
+6. The grading rubric below, filled in with your self-evaluation
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. Use this as a guide to ensure that you include all the required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item.
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-| Requirement | Score |
-| ----- | ----- |
-| Data you created: Satellite imagery base layer is clearly visible *(2 pts)* Custom symbology for all five created layers plus Waterways *(5 pts)* Temple and parking lot footprints are semi-transparent, hit the target areas, and do not overlap *(4 pts)* | /11 |
-| Correcting the canal: BEFORE and AFTER screenshots of the stretch you realigned, taken at the same zoom *(5 pts)* The AFTER line follows the canal in the imagery for at least 300 meters *(2 pts)* | /7 |
-| Culverts: At least 10 points, each snapped onto a waterway where it crosses a road, with the count shown in your attribute table screenshot *(4 pts)* Waterway and Road attributes filled in for every row, visible in the screenshot *(1 pt)* Your written explanation of one culvert *(1 pt)* | /6 |
-| Cartographic elements: Descriptive title *(1 pt)* Labels on the building footprints *(1 pt)* Neatline, legend, north arrow, scale bar, and citations with name, section and lab number *(4 pts)* | /6 |
+| Requirement | Points |
+| --- | --- |
+| **Data you created** | **/11** |
+| Satellite imagery base layer is visible under the data | 1 |
+| At least 10 street light points are visible on the map, placed next to the curb lines | 1 |
+| Street\_Lights has a custom point symbol that can be told apart from the culverts | 1 |
+| Curb\_Lines has a custom line symbol | 1 |
+| Waterways is drawn in a line style clearly different from the curbs | 1 |
+| Culverts has a custom point symbol | 1 |
+| Temple\_Footprint and Parking\_Lot have fills that can be told apart from each other | 1 |
+| Both footprint fills are semi-transparent, so the imagery shows through | 1 |
+| Attribute table screenshot shows a Temple\_Footprint area between 25,000 and 35,000 square feet | 1 |
+| Attribute table screenshot shows a Parking\_Lot area between 60,000 and 80,000 square feet | 1 |
+| On the map, the parking lot is adjacent to the temple and the two polygons do not overlap | 1 |
+| **Correcting the canal** | **/7** |
+| BEFORE screenshot shows the Waterways line and the canal in the imagery visibly disagreeing. 1 point if a BEFORE screenshot is included but the disagreement cannot be seen | 2 |
+| AFTER screenshot of the same stretch is included | 1 |
+| BEFORE and AFTER are taken at the same zoom level and show the same area | 1 |
+| In the AFTER screenshot the line follows the canal in the imagery along the whole stretch. 1 point if only part of the stretch was realigned | 2 |
+| The realigned stretch is at least 300 meters long, and the report states its approximate length | 1 |
+| **Culverts** | **/6** |
+| Culverts attribute table screenshot includes the title bar and every row | 1 |
+| The feature count in the title bar is 10 or more | 1 |
+| On the map, culvert symbols sit on a waterway line where it crosses a road. 1 point if some visible culverts sit off the waterway or away from a road crossing | 2 |
+| Waterway and Road are filled in for every row in the screenshot | 1 |
+| Written explanation names the road and the waterway for one culvert | 0.5 |
+| Written explanation gives the evidence you used to decide it was a culvert rather than a bridge | 0.5 |
+| **Cartographic elements** | **/6** |
+| Title describes the map content (not “Lab 4”) | 1 |
+| Temple\_Footprint and Parking\_Lot polygons are labeled from their Name field | 1 |
+| Legend lists all six data layers and nothing the map does not draw (no basemap entry) | 0.5 |
+| Legend entries have descriptive names, with no file names or underscores | 0.5 |
+| North arrow | 0.5 |
+| Scale bar with labeled units | 1 |
+| Neatline around the page | 0.5 |
+| Citations: basemap, data source, and projection | 0.5 |
+| Your name, class section, lab number, and the date on the layout | 0.5 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

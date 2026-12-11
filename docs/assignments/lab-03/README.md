@@ -224,7 +224,7 @@ Although Part 1 is a group effort, please create and submit your OWN report that
 **Part 1 — the fieldwork, Steps 1 to 9:**
 
 1. A table showing all the collected GPS locations from your group, the averaged values, and the converted GPS coordinates (converted to meters), for the 7 locations you chose to find.  
-2. Your group photos at the 3 locations from the surveying/geocaching section  
+2. Your group photos at the 3 locations from the surveying/geocaching section, each captioned with what the object is and where it is  
 3. Your error conclusion from the geocaching section  
 4. **Using an AI tool of your choice, give the AI your table of data and your error conclusions, and ask the tool to prepare a brief report of the findings with special emphasis on GPS error. Read it, think about it, and add this report to a separate section.**   
    
@@ -239,19 +239,50 @@ Although Part 1 is a group effort, please create and submit your OWN report that
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. Use this as a guide to ensure that you include all the required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. At other times, points are awarded on a scale, depending on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Include your GPS coordinates: Averaged coordinates *(2 pts)* Properly converted to UTM NAD83 Zone 12N *(3 pts)* | /5 |
-| Include your group photos: All 3 locations *(5 pts)* Funny pictures *(0 pts, just TA appreciation)* | /5 |
-| Provide a complete, thoughtful conclusion: Estimated error for each of the 3 locations *(2 pts)* Discussion and proper application of error sources learned about in class lectures/readings, including AI report *(3 pts)* | /5 |
-| Create and include the required map layout: Polygon around campus area *(2 pts)* Both GPS points and corrected points layers *(2 pts)* One extra point on your favorite campus building \[Add to legend\]     *(1 pt)* Area calculation within 10% of about 350 acres *(1 pt)* Useful and clearly visible symbology *(1pt)* Includes all required cartographic elements: *(3 pts total)* Neatline *(0.5 pt)* Legend *(0.5 pt)* North Arrow *(0.5 pt)* Scale Bar *(0.5 pt)* Title *(0.5 pt)* Citations and name/date/lab \# *(0.5 pt)* | /10 |
-| Provide complete, thoughtful, and correct answers to the questions given in the deliverables section: Acceptability of Error *(2 pts)* Error Reduction *(3 pts)* | /5 |
+| Requirement | Points |
+| --- | --- |
+| **GPS coordinates** | **/5** |
+| Table lists the 7 locations by name, with each team member’s latitude and longitude reading at each one | 1 |
+| Table gives the group average latitude and longitude for each of the 7 locations | 1 |
+| Table gives a converted X and Y in meters for each of the 7 locations. 1 point if 4 to 6 locations are converted | 1.5 |
+| Converted values fall in or near the campus range given in step 4 (X 444,000 to 445,000; Y 4,455,000 to 4,456,000) | 1 |
+| Table or its caption states that the converted coordinates are UTM NAD83 Zone 12N | 0.5 |
+| **Group photos** | **/5** |
+| Photo at the first geocaching location | 1 |
+| Photo at the second geocaching location | 1 |
+| Photo at the third geocaching location | 1 |
+| Each photo is captioned with what the object is and where it is. 0.5 point per photo | 1.5 |
+| Group members are visible in the photos | 0.5 |
+| **Error conclusion and AI report** | **/5** |
+| Gives an estimated error as a linear distance with units for each of the 3 geocaching locations. 0.5 point per location | 1.5 |
+| Names at least two sources of GPS error from the readings or lecture | 1 |
+| Connects at least one of those sources to the conditions at a spot your group visited | 1 |
+| AI-prepared report is included in its own labeled section | 1 |
+| The AI report discusses GPS error using your group’s own data | 0.5 |
+| **Map layout** | **/10** |
+| Campus polygon is drawn around the main campus, following the surrounding roads | 1 |
+| Campus polygon is transparent or outline-only, so the imagery and points show through | 1 |
+| Original GPS points layer is shown | 1 |
+| Corrected points layer is shown in a symbol that can be told apart from the original points | 1 |
+| The extra point on your favorite campus building is shown and identified in the legend | 1 |
+| A text box on the layout gives the campus area in acres, within 10% of 350 acres (315 to 385) | 1 |
+| Satellite basemap is visible under the data | 1 |
+| Title describes the map content | 0.5 |
+| Legend lists both point layers and the campus polygon | 0.5 |
+| North arrow | 0.5 |
+| Scale bar | 0.5 |
+| Neatline around the page | 0.5 |
+| Citations (basemap, data credited to you, projection) and your name, class section, and lab number | 0.5 |
+| **Written answers** | **/5** |
+| Acceptability of Error: states the size of the error seen in your map, as a number with units | 0.5 |
+| Acceptability of Error: says acceptable or not acceptable for each of the four cases (foundation corners, fence line, river flow path, city centroid) | 1 |
+| Acceptability of Error: explains why the answer differs between cases by comparing the error to the accuracy each case needs | 0.5 |
+| Error Reduction: gives two specific actions that would reduce the error. 1 point per action | 2 |
+| Error Reduction: says which source of error each action addresses | 1 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

@@ -181,21 +181,61 @@ Submit a pdf file that contains:
 2. Your layout, including all 3 views required in step \#31  
 3. Your workflow diagram  
 4. Your justification of the 2 locations that you selected  
-5. The grading rubric, filled in with your self evaluation
+5. A screenshot of your PotentialCustomers attribute table that shows the total number of features  
+6. The grading rubric, filled in with your self evaluation
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. You should use this as a guide to make sure that you include all the required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. Other times, points are given on a scale, depending on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Create and include the required map layout: Includes 1 view of Utah County, showing correct final “PotentialCustomers” output *(4 pts)* Includes 2 inset maps of the selected sites *(3 pts)* Includes all required cartographic elements *(3 pts)* | /10 |
-| Create and include your workflow diagram: Includes every layer and tool used in this lab *(6 pts)* Drawn as a diagram (rectangles for layers, ovals for tools, arrows between them), neat and legible *(4 pts)* | /10 |
-| Provide complete, thoughtful justification of your site selections: Final sites are valid locations \- see step 30 for criteria *(5 pts)* Includes justification of both selected sites *(5 pts)* | /10 |
+| Requirement | Points |
+| --- | --- |
+| **Map layout** | **/10** |
+| Zoomed-out view shows the PotentialCustomers layer across Utah County | 1 |
+| PotentialCustomers is symbolized so it stands out from the basemap | 0.5 |
+| Your attribute table screenshot shows the PotentialCustomers feature total. Full credit: close to the count given in step 29. 0.5 point: close to the larger count step 29 warns about. No credit: no screenshot | 1.5 |
+| Both proposed sites are marked with points on the zoomed-out view | 1 |
+| Inset map for site 1 is on the Google Satellite basemap | 1 |
+| Inset map for site 2 is on the Google Satellite basemap | 1 |
+| Site 1 inset is zoomed in far enough to see what is on the ground there, with the site marked | 0.5 |
+| Site 2 inset is zoomed in far enough to see what is on the ground there, with the site marked | 0.5 |
+| Title that says what the map shows | 0.5 |
+| Legend that names every data layer on the map | 0.5 |
+| North arrow | 0.5 |
+| Scale bar with labeled units | 0.5 |
+| Text box with your name and the date | 0.5 |
+| Data sources named on the layout: UGRC and Walmart | 0.5 |
+| **Workflow diagram** | **/10** |
+| The four source datasets each appear as a rectangle: county boundaries, roads, census blocks, and Walmart locations | 1 |
+| County branch: the tool that makes UtahCounty is named, with its input and output | 0.5 |
+| Roads branch names every tool you ran, in order, from the downloaded roads to the 2-mile road buffer (steps 12, 14, 15, and 25). Subtract 0.5 for each tool missing | 1.5 |
+| Walmart branch names every tool you ran, in order, from the streamed locations to the 2-mile Walmart buffer (steps 13, 20, and 26). Subtract 0.5 for each tool missing | 1.5 |
+| Census branch names every tool you ran, in order, from the downloaded blocks to the high-density blocks (steps 17, 18, 22, and 24). Subtract 0.5 for each tool missing | 1.5 |
+| Final stage: the two tools from steps 27 and 28 each have two arrows in, and the diagram ends at PotentialCustomers | 1 |
+| Tool labels carry their key settings: the buffer distance, the target CRS, and the density threshold. Full credit: all three. 0.5 point: one or two | 1 |
+| Every tool’s output is a named intermediate layer; no arrow runs straight from one tool to the next | 0.5 |
+| Every layer is a rectangle and every tool is an oval or circle, with no exceptions | 0.5 |
+| Arrows show direction, from each input layer into the tool and from the tool to its output | 0.5 |
+| All text in the diagram is legible in the PDF | 0.5 |
+| **Site selections and justification** | **/10** |
+| Site 1 point touches or is surrounded by PotentialCustomers polygons on the zoomed-out view | 1 |
+| Site 2 point touches or is surrounded by PotentialCustomers polygons on the zoomed-out view | 1 |
+| Site 1 inset shows land that is not a park, school playground, or cemetery | 1 |
+| Site 2 inset shows land that is not a park, school playground, or cemetery | 1 |
+| Site 1 point on the zoomed-out view is the same place its inset shows | 0.5 |
+| Site 2 point on the zoomed-out view is the same place its inset shows | 0.5 |
+| Site 1 justification: says where the site is (city and nearest street or landmark) and what is on the land now | 0.5 |
+| Site 1 justification: names the freeway or highway that puts it within 2 miles of a major road | 0.5 |
+| Site 1 justification: names the nearest existing Walmart and says the site is at least 2 miles from it | 0.5 |
+| Site 1 justification: describes the high-density blocks around the site that it would serve | 0.5 |
+| Site 1 justification: gives a reason this spot beats other candidate areas on your map | 0.5 |
+| Site 2 justification: says where the site is (city and nearest street or landmark) and what is on the land now | 0.5 |
+| Site 2 justification: names the freeway or highway that puts it within 2 miles of a major road | 0.5 |
+| Site 2 justification: names the nearest existing Walmart and says the site is at least 2 miles from it | 0.5 |
+| Site 2 justification: describes the high-density blocks around the site that it would serve | 0.5 |
+| Site 2 justification: gives a reason this spot beats other candidate areas on your map | 0.5 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

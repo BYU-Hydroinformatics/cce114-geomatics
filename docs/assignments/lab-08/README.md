@@ -128,23 +128,56 @@ Submit a PDF file that contains:
 
 1. Your name, date, class section, and lab assignment number  
 2. Your completed metadata table from Part 1  
-3. Complete, thoughtful answers to questions 1-6 in Part 2  
-4. A screenshot of your metadata  
+3. Your answers to questions 1-6 in Part 2, numbered  
+4. A screenshot of your saved metadata file open as plain text, showing at least the first 25 lines and the title, abstract, license, contact, and history you entered (add a second screenshot if they do not fit in one)  
 5. The grading rubric, filled in with your self-evaluation
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. Use this as a guide to ensure you include all required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. Other times, points are awarded on a scale based on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Provide the requested metadata table: Table with each required point of information *(5 pts)* | /5 |
-| Provide correct and thoughtful answers to each of the 6 questions in Part 2: Each question is answered correctly using information from the metadata, and open-ended questions have a complete, thoughtful response *(18 pts)* | /18 |
-| Provide a screenshot of your metadata: Screenshot shows that the metadata was correctly created and exported *(7 pts)* | /7 |
+| Requirement | Points |
+| --- | --- |
+| **Metadata table (Part 1)** | **/5** |
+| Who: names the people or organizations the metadata credits | 1 |
+| What: summarizes the abstract in your own words and lists keywords from the file | 1 |
+| When: gives the date published and/or the date updated, written as a calendar date | 1 |
+| Where: gives the bounding coordinates from the metadata | 1 |
+| Why: gives the purpose the metadata states, or says that none is stated | 1 |
+| **Question 1 (Utah Buildings, currency)** | **/3** |
+| Gives the date the dataset was last updated, as a calendar date read from the metadata | 1 |
+| Says whether the dataset is likely to be up to date for this project | 1 |
+| Supports that judgment by comparing the date with the two years of changes described in the question | 1 |
+| **Question 2 (Utah Buildings, credit)** | **/2** |
+| Names the person, company, or organization the metadata credits with creating the data, which is not the distributor. Full credit: named as the metadata names it; 1 point if the name is vague or incomplete | 2 |
+| **Question 3 (Land Ownership, use constraints)** | **/3** |
+| Quotes or paraphrases the use constraints from the metadata | 1 |
+| Gives a clear yes or no on whether the shapefile is usable for legal, engineering, and surveying purposes | 1 |
+| The yes or no follows from the constraint text you cited | 1 |
+| **Question 4 (Utah Major Lakes and Utah Roads, CRS)** | **/4** |
+| Names the CRS of Utah Major Lakes | 1 |
+| Names the CRS of Utah Roads | 1 |
+| Notes the map units | 0.5 |
+| Says whether the two CRSs match | 0.5 |
+| Explains why the comparison matters for road measurements, including what would go wrong if the two did not match and nobody checked | 1 |
+| **Question 5 (Utah Major Lakes, currency)** | **/3** |
+| Gives the date found in the metadata, as a calendar date | 1 |
+| Gives a clear yes or no on whether the data is usable for the precise, current waterline | 1 |
+| Gives a reason that connects the date or the nature of the dataset to a waterline that changes | 1 |
+| **Question 6 (Utah Major Lakes, contact)** | **/3** |
+| Reports the contact details the XML file carries under “cntinfo” | 1 |
+| Records the organization, phone number, and email address you would actually use | 1 |
+| Says why you chose that contact over the other source | 1 |
+| **Metadata screenshot** | **/7** |
+| The screenshot shows the saved metadata file open as plain text, not the QGIS Layer Properties window | 1 |
+| At least the first 25 lines of the file are visible | 1 |
+| The title “Lehi Project Wetland Boundaries” is visible | 1 |
+| An abstract is visible that gives both the data collection method and the purpose | 1 |
+| The Creative Commons Attribution 4.0 license is visible | 1 |
+| The contact is visible: your name, the organization “Transportation Firm”, and your email | 1 |
+| The history is visible: the created date of October 28, 2024 and a published date | 1 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

@@ -309,6 +309,30 @@ subfolder, built by marp-cli in the workflow. `slides/theme/cce114.css` is the s
 Collected from the conversion notes at the end of each deck (search for `Conversion notes` and
 `TODO`) and from `tools/image-improvements-handoff.md`:
 
+- **Lab rubrics itemized (2026-12-10), for the next offering.** Every lab's Grading Rubric is now
+  one checkable line per row (0.5 to 3 points) under group rows that keep the old subtotals; totals
+  are unchanged (30, and 60 for Lab 12). Several labs gained a deliverable so a line can be graded
+  from the PDF: Lab 1 a second, statewide screenshot; Lab 2 the town's population and `LAN_FA_TY`
+  value; Lab 3 photo captions; Lab 4 the canal stretch length and two area-table screenshots; Lab 5
+  Identify Results screenshots; Lab 10 a homes attribute table and the market and recreation
+  measurements; Lab 11 a PotentialCustomers attribute table; Lab 12 at least three captioned
+  intermediate pictures and one stated limitation. Still to decide or fix:
+    - Learning Suite's Lab 12 rubric still has the six bare categories; the category totals match,
+      so it works, but the line items are only on the site.
+    - Lab 4 Step 6 lists title, legend, scale bar, north arrow, name and date; the rubric also
+      grades neatline, citations, section and lab number. Align the step with the rubric.
+    - Lab 4's backup-data note says "skip to step 4" and Lab 3 step 10 says names come "from
+      Step 2" (they are in Step 1): stale step numbers, not fixed.
+    - Lab 3 step 43 calls 330 to 380 acres sensible; the rubric keeps the older 315 to 385.
+    - Labs 5, 6 and 9 say "all required cartographic elements" in their steps; the rubric lines
+      use Lab 2's six. Lab 11 follows its own step 31.3 (no neatline; name and date).
+    - Lab 11 Deliverables ask for class section and lab number, but step 31.3 and the rubric ask
+      only for name and date.
+    - Thresholds the rubric sets that the steps do not: Lab 3 "at least two error sources",
+      Lab 10 "70 to 79 homes" for partial credit, Lab 12 "at least three criteria".
+    - Not checked in QGIS: that a `.qmd` file shows title, abstract, license, contact and history
+      near the top (Lab 8), and that the lab machines' image viewer shows the `.tif` extension
+      (Lab 5).
 - **Final exam day (resolved 2026-09-02):** the university slot for Fall 2026 is Thu Dec 17, 11:00 am to
   2:00 pm, 234 CB. The site now says finals week generically; Dec 8 is final exam review.
   Learning Suite's Dec 8 entry, a new Dec 17 entry, and the Final Exam assignment date were updated the

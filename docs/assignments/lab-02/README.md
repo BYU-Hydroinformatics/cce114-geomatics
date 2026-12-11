@@ -241,7 +241,7 @@ Submit a PDF file that contains:
 
 1. Your name, date, class section, and lab assignment number  
 2. Your map layout  
-3. The name of your chosen city location  
+3. The name of your chosen city location, its population from the municipal boundaries attribute table, and whether its facility is listed as `AIRPORT` or `HELIPORT` in the `LAN_FA_TY` field  
 4. Short answers to these three questions:  
     1. In step 4 you set the project's coordinate reference system to EPSG:26912 instead of leaving it at the default. Why does a map of Utah use that one?  
     2. You used categorized symbology for the roads and graduated symbology for the cities. What does graduated symbology show a reader that categorized symbology cannot, and why was each the right choice for its layer?  
@@ -250,18 +250,45 @@ Submit a PDF file that contains:
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. Use this as a guide to ensure that you include all the required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-In some cases, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. In other cases, points are awarded on a scale, depending on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item. 
-
-| Requirement | Score |
-| ----- | ----- |
-| Symbology on the three data layers: Google Satellite basemap layer is visible *(1 pt)* Custom point symbol with more than one symbol layer *(3 pts)* Roads show only the highways, cartocodes 1-5 *(3 pts)* City boundaries use graduated symbology on population, with readable class labels *(3 pts)* Boundaries are transparent enough to see the terrain *(1 pt)* Cities are clearly labeled with their names *(1 pt)* | /12 |
-| Chosen location: Meets all three of the film company's criteria *(3 pts)* Zoomed to a level that clearly shows which town you chose *(2 pts)* | /5 |
-| Cartographic elements, 1 pt each: Neatline, Legend, North Arrow, Scale Bar, Title, Citations and name/section/lab number | /6 |
-| Written answers, in your own words: Why EPSG:26912 *(2 pts)* Graduated versus categorized symbology *(3 pts)* A way this data could mislead a reader *(2 pts)* | /7 |
+| Requirement | Points |
+| --- | --- |
+| **Symbology on the three data layers** | **/12** |
+| Satellite basemap is visible under the data | 1 |
+| Airports are not drawn with the default single-dot marker | 1 |
+| Airport symbol shows two symbol layers: a simple marker and an SVG image. 1 point if only one of the two is visible | 2 |
+| Roads show only the highways (CARTOCODE 1 to 5); no residential street network is drawn. 1 point if highways are symbolized but other roads still draw | 2 |
+| Highways are drawn in one color and width that stands out against the imagery | 1 |
+| City boundaries are shaded by population with a graduated color ramp in 5 classes, as the legend shows. 1 point if graduated but not 5 classes | 2 |
+| Population class labels in the legend are whole numbers, with no trailing decimals | 1 |
+| City polygons are transparent enough that the imagery shows through them | 1 |
+| Cities are labeled with their names, and the labels are readable over the imagery | 1 |
+| **Chosen location** | **/5** |
+| Report names the chosen town and states its population from the attribute table | 1 |
+| The stated population is in the low thousands or less, and is not 0 | 1 |
+| An airport symbol sits inside the town boundary on the map, and the report states the facility is an `AIRPORT`, not a `HELIPORT` | 1 |
+| A highway line passes through the town boundary on the map | 1 |
+| Layout is zoomed so the town boundary fills most of the map frame and its name label is readable | 1 |
+| **Cartographic elements** | **/6** |
+| Title describes the map content (not “Lab 2”) | 1 |
+| Legend lists every data layer the map draws and nothing it does not (no basemap entry) | 0.5 |
+| Legend entries have descriptive names, with no file names or underscores | 0.5 |
+| North arrow | 1 |
+| Scale bar with labeled units | 1 |
+| Neatline around the page | 1 |
+| Citations: basemap, data source, and projection | 0.5 |
+| Your name, class section, and lab number on the layout | 0.5 |
+| **Written answers, in your own words** | **/7** |
+| Why EPSG:26912: identifies the coordinate reference system that code refers to | 1 |
+| Why EPSG:26912: gives a reason it suits a map of Utah, tied to location or to measurement | 1 |
+| Graduated versus categorized: says what kind of attribute each method is meant for | 1 |
+| Graduated versus categorized: says what a reader learns from graduated symbology that categorized symbology cannot show | 1 |
+| Graduated versus categorized: ties each method to the field it was used on in this lab (roads and cities) | 1 |
+| Misleading data: names one specific thing in this lab’s data that could have led to a wrong answer | 1 |
+| Misleading data: says whether a reader of your map could tell, and why or why not | 1 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

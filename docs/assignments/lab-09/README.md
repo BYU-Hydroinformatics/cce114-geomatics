@@ -189,17 +189,54 @@ Submit a pdf file that contains:
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. You should use this as a guide to make sure that you include all the required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. Other times, points are given on a scale, depending on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Create and include the required map layout for Part 1: Context textbox *(2 pt)* Clearly shows elevations above/below Yellowstone Lake *(5 pts)* Includes all required cartographic elements *(3 pts \- see previous labs for details)* | /10 |
-| Create and include the required map layout for Part 2: Context textbox *(1 pt)* Labels *(1 pts)* Clearly shows geysers and their 1km radius *(5 pt)* Includes all required cartographic elements *(3 pts \- see previous labs for details)* | /10 |
-| Create and include the required map layout for Part 3: Context textbox *(2 pt)* Clearly shows correct search area, Fish Creek Road, and state borders *(5 pts)* Includes all required cartographic elements *(3 pts \- see previous labs for details)* | /10 |
+| Requirement | Points |
+| --- | --- |
+| **Layout 1: flood risk below lake level** | **/10** |
+| Context text box is on the layout and says what the map represents | 1 |
+| Context text box states the lake elevation used as the cutoff, with units | 1 |
+| Reclassified raster is shown in exactly two classes (below the lake, above the lake). Full credit: two colors you chose with the Paletted/Unique values renderer. 1 point: two classes shown but left in the default black and white | 2 |
+| Legend says in words which color is below lake level and which is above (not just 0 and 1) | 1 |
+| Map frame shows Yellowstone Lake and the park around it | 1 |
+| Layout is on its own full page and its text is readable at that size | 1 |
+| Title that says what the map shows | 0.5 |
+| Legend that names every data layer on the map | 0.5 |
+| North arrow | 0.5 |
+| Scale bar with labeled units | 0.5 |
+| Neatline around the page | 0.5 |
+| Citations: the source of the elevation data, plus your name, section, and lab number | 0.5 |
+| **Layout 2: geyser evacuation zone** | **/10** |
+| Context text box is on the layout and says what the map represents | 0.5 |
+| Context text box states the buffer distance, with units | 0.5 |
+| All four geyser points carry a readable name label | 1 |
+| Four geyser points are visible, and one of them is Old Faithful | 1 |
+| Buffer polygon surrounds all four points | 1 |
+| Buffer is dissolved: one merged shape with no overlapping circle outlines inside it | 1 |
+| Buffer edge sits about 1 km from the nearest geyser when checked against your scale bar | 1 |
+| Basemap is visible, including inside the buffer, so buildings in the evacuation zone can be seen | 1 |
+| Title that says what the map shows | 0.5 |
+| Legend that names every data layer on the map | 0.5 |
+| North arrow | 0.5 |
+| Scale bar with labeled units | 0.5 |
+| Neatline around the page | 0.5 |
+| Citations: the source of the basemap, plus your name, section, and lab number | 0.5 |
+| **Layout 3: helicopter search area** | **/10** |
+| Context text box is on the layout and says what the map represents | 1 |
+| Context text box names all three conditions that define the search area (see the Step 3 introduction) | 1 |
+| Search area polygon is shown as its own symbolized layer | 1 |
+| Search area stays on the Idaho side of the state border and has the road buffer cut out of it (it does not reach Fish Creek Road) | 1 |
+| Fish Creek Road is shown as its own line layer, not as a yellow selection in the full roads layer | 1 |
+| Idaho state border is shown | 1 |
+| Map is zoomed so the search area and Fish Creek Road are both easy to see | 1 |
+| Title that says what the map shows | 0.5 |
+| Legend that names every data layer on the map | 0.5 |
+| North arrow | 0.5 |
+| Scale bar with labeled units | 0.5 |
+| Neatline around the page | 0.5 |
+| Citations: the sources of the park, state, and road data, plus your name, section, and lab number | 0.5 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

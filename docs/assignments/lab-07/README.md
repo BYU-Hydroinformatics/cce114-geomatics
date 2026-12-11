@@ -158,7 +158,7 @@ Submit a PDF file that contains:
 
 1. The layout of the 4 different projections, states, and Tissot circles is included  
 2. A screenshot of the QGIS window with the mystery coordinate points in different projections  
-3. A screenshot of your work on thetruesize.com and your answers to each of the questions  
+3. A screenshot of your work on thetruesize.com, your first-guess answers to questions a-e, and your answers to questions a-d after using the site  
 4. Answers to the following questions:  
     1. What kind of distortion do you see in each different projection? (Area, shape, distances, etc.)  
     2. WGS84 (EPSG:4326) is the default CRS for GPS receivers, Google Earth, and many other mapping tools. Why can’t we just use that CRS for everything everywhere?  
@@ -166,18 +166,39 @@ Submit a PDF file that contains:
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. You should use this as a guide to ensure you include all the required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. Other times, points are given on a scale, depending on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Create and include the required 4-projection map layout: Basemap layer is visible *(1 pt)* States, Tissot circles, and name are visible *(6 pts)* Layout is neat and provides a view of all 4 required projections *(8 pts)* | /15 |
-| Include a screenshot of mystery points: Your screenshot shows all 4 required point layers (6 points in all) in their proper locations *(5 pts)* | /5 |
-| Include a screenshot of thetruesize.com work: Your work is clearly visible in the screenshot *(2 pts)* Your answers (correct or incorrect) from the first attempt at questions a-e *(3 pts)* | /5 |
-| Provide correct and thoughtful answers to the questions in the deliverables: Your responses sufficiently answer each question *(5 pts)* | /5 |
+| Requirement | Points |
+| --- | --- |
+| **Four-projection layout** | **/15** |
+| Four map frames of about equal size are on one page | 1 |
+| One frame is drawn in EPSG:26912 (UTM Zone 12N) | 1 |
+| One frame is drawn in EPSG:3857 (WGS 84 / Pseudo-Mercator) | 1 |
+| One frame is drawn in ESRI:102003 (USA Contiguous Albers Equal Area Conic) | 1 |
+| One frame is drawn in EPSG:4326 (WGS 84) | 1 |
+| Each frame has a title beside it naming the projection it uses (0.5 points per frame) | 2 |
+| The state boundaries are visible in every frame (0.5 points per frame) | 2 |
+| The Tissot circles are visible in every frame (0.5 points per frame) | 2 |
+| Each frame is zoomed in on the United States (0.5 points per frame) | 2 |
+| The Google Satellite basemap is visible | 1 |
+| Your name is on the layout | 1 |
+| **Mystery points screenshot** | **/5** |
+| The mystery points read as EPSG:26912 (zone 12N) are visible | 1 |
+| The mystery points read as EPSG:26911 (zone 11N) are visible, in a different place from the zone 12N pair | 1 |
+| The origin (0,0) point read as zone 12N is visible | 1 |
+| The origin (0,0) point read as zone 11N is visible, in a different place from the zone 12N origin | 1 |
+| The screenshot is of the QGIS window and its Layers panel lists all four point layers | 0.5 |
+| The point symbols are changed so every point can be found at the zoom shown | 0.5 |
+| **thetruesize.com** | **/5** |
+| The screenshot shows thetruesize.com with the shapes you dragged into place for questions a through d (0.5 points per question) | 2 |
+| A first-guess answer from Google Maps is written for each of questions a through e; these are not graded for correctness (0.5 points per question) | 2.5 |
+| Your answers after using thetruesize.com are written for questions a through d | 0.5 |
+| **Written answers** | **/5** |
+| Distortion question: for each of the four projections in your layout, names the kind of distortion you see, such as area, shape, or distance (0.5 points per projection) | 2 |
+| Distortion question: ties at least one of those to what the Tissot circles or the state shapes do in your own layout | 1 |
+| WGS 84 question: gives a reason that comes from how that CRS records position. Full credit: the reason is explained in your own words and names a consequence for measurement or analysis; 1 point if a reason is given with no consequence | 2 |
 | **Total** | **/30** |
 
 ## **Extra Links**

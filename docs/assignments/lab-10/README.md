@@ -228,21 +228,64 @@ Open Air Market
 Submit a PDF file that contains:
 
 1. Your exported layout (a full page), complete with all cartographic elements and the locator map  
-2. Your responses to the questions from step 12 and the final discussion questions  
-3. The grading rubric, filled in with your self-evaluation
+2. Your responses to the questions from step 12 and the final discussion questions, and your reflection from step 47  
+3. A screenshot of your homes point layer’s attribute table that shows the total number of features  
+4. The measured area of your market in m², and the size of your recreational area with the soccer field dimensions you used  
+5. The grading rubric, filled in with your self-evaluation
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. You should use this as a guide to make sure that you include all the required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a “yes or no” basis, giving full points if something is present and none if it is not. Other times, points are given on a scale, depending on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Create and include the required map layout: Includes all required site elements, with clear symbology *(14 pts)* Labels for the rec area, market, church, mosque, and school *(1 pt)* Locator map, with its own separate north arrow *(2 pts)* Includes all required cartographic elements *(3 pts)* | /20 |
-| Provide complete, thoughtful, and correct answers to the questions given in the lab instructions: Questions from Step \#12 \- The Site *(5 pts)* Final Discussion Questions *(5 pts)* | /10 |
+| Requirement | Points |
+| --- | --- |
+| **Site plan** | **/14** |
+| Google Satellite Hybrid basemap is visible under the plan | 0.5 |
+| Project boundary is shown | 0.5 |
+| Flood hazard zone is shown as a buffer along the canals that outline the property and the canal that bisects it | 1 |
+| 15 protected areas are shown as buffered circles inside the project boundary | 1 |
+| 80 homes are placed, confirmed by your attribute table screenshot. Full credit: 80 or more. 1 point: 70 to 79. No credit: fewer than 70, or no screenshot | 2 |
+| No home circle overlaps another home circle | 1 |
+| No home or large structure sits in the flood hazard zone | 0.5 |
+| No home or large structure sits in a protected area | 0.5 |
+| Three large structures are shown as circles visibly larger than the homes | 1 |
+| Roads are drawn as buffered polygons with width, not as bare centerlines | 0.5 |
+| Roads form one connected network that reaches the existing intersection at the southernmost corner of the project boundary | 1 |
+| No road crosses a protected area | 1 |
+| No home or large structure is cut off: each one sits beside a road | 0.5 |
+| Recreational area polygon is shown, and your reported measurement shows it fits at least 2 soccer fields at the field dimensions you cite | 1 |
+| Market polygon is shown beside a road, and your reported area for it is at least 4000 m² | 1 |
+| Homes, large structures, roads, flood hazard zone, protected areas, market, and recreational area each have their own symbol and can be told apart | 1 |
+| **Labels and locator map** | **/3** |
+| Readable labels on all five: market, recreational area, church, mosque, and school | 1 |
+| Locator map is on the layout and shows the province borders of Mozambique | 0.5 |
+| Locator map carries the “Manga Project” label at the project location | 0.5 |
+| Locator map shows only the provinces and the project label, with none of the site plan layers drawn on it | 0.5 |
+| Locator map has its own north arrow, separate from the main map’s | 0.5 |
+| **Cartographic elements** | **/3** |
+| Title that says what the map shows | 0.5 |
+| Legend that names every data layer on the map | 0.5 |
+| North arrow for the main map | 0.5 |
+| Scale bar for the main map with labeled units | 0.5 |
+| Neatline around the page | 0.5 |
+| Citations: your data sources, plus your name, section, and lab number | 0.5 |
+| **Written answers** | **/10** |
+| Step 12: says whether people are already using the site and names the kinds of activity you can see in the imagery | 1 |
+| Step 12: says whether any structures or farmland would have to be bought or moved, and where on the site they are | 1 |
+| Question 1: names specific additional data or information (not just “more data”) and what you would use it for | 1 |
+| Question 1: names a potential source for that data | 0.5 |
+| Question 2: says whether existing structures on the site would need to be removed | 0.5 |
+| Question 2: describes the impact on the people now using the property | 0.5 |
+| Question 2: proposes what should be done about them | 0.5 |
+| Question 3: gives the total road surface area as a number with units | 0.5 |
+| Question 3: says how you found that number | 0.5 |
+| Question 3: compares your road design with the example plan in terms of cost and maintenance | 0.5 |
+| Question 4: gives a reason the recreational area can use flood hazard space when the other layers cannot | 1 |
+| Question 4: names at least one other sustainable use of flood-prone land | 0.5 |
+| Reflection: refers to something specific you did or learned in this lab | 1 |
+| Reflection: says how you could use tools like these to make a difference as a graduate | 1 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

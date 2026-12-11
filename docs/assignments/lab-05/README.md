@@ -195,23 +195,57 @@ This scenario is less hypothetical than you might think. The 80 MW Elektron Sola
 Submit a PDF file that contains the following:
 
 1. Your two map layouts, with all required elements and layers shown  
-2. Your screenshot of the exported slope file  
-3. Your elevation values of Utah Lake, the EB, and the Y  
+2. Your screenshot of the exported slope file open in an image viewer, with the file name and “.tif” extension visible  
+3. Your elevation values, in meters, of Utah Lake, the Clyde/EB, and the top of the Y, each with a screenshot of the Identify Results panel showing the “Band 1” value you read  
 4. The grading rubric, filled in with your self-evaluation
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. Use this as a guide to ensure you include all the required elements for this lab. Under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. Other times, points are given on a scale, depending on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Create and include the required map layouts: Raster layers shown have been merged *(1 pt)* Google Satellite basemap layer is visible *(1 pt)* Hillshade and singleband pseudocolor layers visible in Elevation layout *(5 pts)* Legible city labels *(1 pt)* Slope raster shows proper tool results in Slope Layout *(5 pts)* Each includes all required cartographic elements *(6 pts \- see previous labs for details)* | /19 |
-| Include a screenshot of your exported slope file: Screenshot shows that the slope layer has been exported as a .tif file and opened in an image viewer *(5 pts)* | /5 |
-| Include your elevation values (in meters) for the following locations: Utah Lake *(2 pts)* The Engineering Building *(2 pts)* The Y *(2 pts)* | /6 |
+| Requirement | Points |
+| --- | --- |
+| **Elevation layout** | **/10** |
+| Google Satellite basemap is visible around or beneath the elevation layers | 0.5 |
+| The elevation is one merged raster: the color ramp runs continuously across the whole area, with no seams or jumps in color between tiles | 1 |
+| The map covers Utah Lake, Provo, and Y Mountain | 1 |
+| Elevation is drawn with a Singleband pseudocolor color ramp. Full credit: the ramp is applied across the whole merged raster; 1 point if color shows on only part of it | 2 |
+| Hillshade relief shows through the semi-transparent color layer, so the mountains look shaded. Full credit: both the color and the shading are visible together; 1 point if the hillshade is present but hidden or washed out by the color | 2 |
+| City names are labeled, with no point symbols, and can be read against the raster | 0.5 |
+| Title that names the area and says the map shows elevation | 0.5 |
+| Legend | 0.5 |
+| North arrow | 0.5 |
+| Scale bar | 0.5 |
+| Neatline around the page | 0.5 |
+| Citations text (basemap, data source, projection) with your name, section, and lab number | 0.5 |
+| **Slope layout** | **/9** |
+| Google Satellite basemap is visible around or beneath the slope layer | 0.5 |
+| The Slope tool output is shown over the same area. Full credit: the flat lake and valley floor sit at one end of the ramp and the steep mountain sides at the other; 1 point if a slope layer is shown but is mostly hidden or cut off | 2 |
+| Only the slope, city, and basemap layers are visible: no elevation color and no hillshade | 1 |
+| The legend lists the slope layer only; the other entries have been removed | 1 |
+| The slope legend entry reads “Slope (degrees)” | 1 |
+| City names are labeled, with no point symbols, and can be read against the raster | 0.5 |
+| Title changed to say the map shows slope | 0.5 |
+| Legend | 0.5 |
+| North arrow | 0.5 |
+| Scale bar | 0.5 |
+| Neatline around the page | 0.5 |
+| Citations text (basemap, data source, projection) with your name, section, and lab number | 0.5 |
+| **Screenshot of the exported slope file** | **/5** |
+| A screenshot of your computer screen is included | 1 |
+| The file is open in an image viewer, not in QGIS | 1 |
+| The image shown is the slope raster | 1 |
+| The file name “UV\_slope” is visible in the screenshot | 1 |
+| The “.tif” extension or a TIFF file type is visible in the screenshot | 1 |
+| **Elevation values** | **/6** |
+| Utah Lake: one elevation value is reported, with meters written as the unit | 1 |
+| Utah Lake: an Identify Results screenshot shows the click on the lake and a “Band 1” value that matches the number you reported | 1 |
+| The Clyde/EB: one elevation value is reported, with meters written as the unit | 1 |
+| The Clyde/EB: an Identify Results screenshot shows the click on the building and a “Band 1” value that matches the number you reported | 1 |
+| The top of the Y: one elevation value is reported, with meters written as the unit | 1 |
+| The top of the Y: an Identify Results screenshot shows the click at the top of the Y and a “Band 1” value that matches the number you reported | 1 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**

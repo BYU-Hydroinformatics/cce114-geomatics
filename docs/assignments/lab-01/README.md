@@ -124,7 +124,9 @@ This is an easy task in QGIS that you can accomplish by downloading an existing 
 
 Submit a PDF file that contains:
 
-1. Your QGIS screenshot  
+1. Two screenshots of your entire QGIS window:  
+    1. The statewide view from step 26, before you zoom in, showing the faults, the labeled county outlines, and the state boundary over the basemap  
+    2. The view zoomed in on the BYU campus from step 29  
 2. The answer to these questions:  
     1. What is GIS?  
     2. What is QGIS?  
@@ -137,17 +139,39 @@ Submit a PDF file that contains:
 
 ## **Grading Rubric**
 
-The following rubric will be used to evaluate your lab assignment. Use this as a guide to ensure that you include all the required elements for this lab. Shown under “Score” is the maximum possible points you can receive for each item. 
+Each line below is graded on its own. A line worth 1 point or less is all or nothing: it is in your report or it is not. A line worth more can earn partial credit, and the line says what full credit takes. A grader can only credit what is visible in your PDF, so if a line asks for something, make sure your report shows it.
 
-Sometimes, points are awarded on a "yes or no" basis, giving full points if something is present and none if it is not. At other times, points are awarded on a scale, depending on how well you complete the task. Please keep this in mind. For example, if there is a written answer required, grading will be based on a scale of points, depending on the quality and completeness of your written answer.
+Copy the rubric into your lab report and fill in your self-evaluation: the points you believe you earned on each line.
 
-Copy the rubric and paste it into your lab report. Fill in your self-evaluation of the rubric, showing how many points you feel you have earned for each item.
-
-| Requirement | Score |
-| ----- | ----- |
-| Include a screenshot of your QGIS window, showing the following: A visible fault line layer *(2 pts)* Counties are visible *(1 pt)* Utah Shape Boundary is visible *(1 pt)* Labels are included *(1 pt)* The Google Satellite Hybrid basemap layer *(5 pts)* | /10 |
-| Provide complete, thoughtful, and correct answers to the 3 questions given in the deliverables section: What is GIS? *(4 pts)* What is QGIS? *(3 pts)* Do any fault lines run through the BYU campus? If so, where? *(3 pts)* | /10 |
-| Provide a complete, thoughtful article discussion: Article link *(2 pts)* Project explanation, including how GIS was likely used *(5 pts)* Why did you find it interesting *(3 pts)* | /10 |
+| Requirement | Points |
+| --- | --- |
+| **QGIS screenshots** | **/10** |
+| Statewide screenshot: the satellite basemap is visible under the data | 1 |
+| Statewide screenshot: the fault lines are drawn on top of the basemap, not hidden under it | 1 |
+| Statewide screenshot: the fault line color and width stand out against the imagery | 1 |
+| Statewide screenshot: county boundaries are drawn as outlines, with the basemap showing through | 1 |
+| Statewide screenshot: the Utah state boundary is drawn as an outline | 1 |
+| Statewide screenshot: county name labels are visible | 1 |
+| Campus screenshot: shows the entire QGIS window, with the Layers panel listing the faults, counties, state boundary, and basemap layers | 1 |
+| Campus screenshot: zoomed in on the BYU campus. Full credit: campus fills most of the map and its buildings are recognizable. 1 point if campus is in view but the map is zoomed out to the city or valley | 2 |
+| Campus screenshot: the faults layer and the satellite basemap are both turned on | 1 |
+| **Written answers** | **/10** |
+| What is GIS: spells out what the letters stand for | 1 |
+| What is GIS: explains, in your own words, what kind of data a GIS works with and what it lets you do with that data. 1 point if only one of the two is covered | 2 |
+| What is GIS: gives one concrete example of a question or task a GIS is used for | 1 |
+| What is QGIS: says what kind of software QGIS is and how it relates to GIS in general. 1 point if only one of the two is covered | 2 |
+| What is QGIS: states one specific fact about QGIS from this lab, such as its license, the systems it runs on, or the version used in this course | 1 |
+| Fault lines: states plainly whether or not any fault line runs through the BYU campus | 1 |
+| Fault lines: says where the nearest fault or faults run relative to campus, using buildings, streets, or compass directions | 1 |
+| Fault lines: the answer agrees with what your campus screenshot shows | 1 |
+| **Article discussion** | **/10** |
+| A link to the article is pasted in the report | 1 |
+| The article is about a real engineering project or study that used GIS (or, for the alternative, John Snow’s cholera map) | 1 |
+| Explains the project: what was studied or built, and where or by whom. 1 point if only one of the two is covered | 2 |
+| Names at least one kind of data that was mapped | 1 |
+| Says what was done with the mapped data or what it revealed (for the John Snow alternative, how his method relates to GIS). 1 point for a general statement that GIS was used | 2 |
+| Gives a reason for your interest that is specific to this project, not a general statement that GIS is useful. 1 point for a general reason | 2 |
+| Connects the project to your own interests, major, or experience | 1 |
 | **Total** | **/30** |
 
 ## **Using AI on This Lab**
