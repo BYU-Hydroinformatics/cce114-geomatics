@@ -69,8 +69,10 @@ discussion. It must include at least:
 * A **problem statement:** what you are siting, where, why, and your siting criteria, each as a
   number and a unit.
 * A **description of all the data** you used: every layer, where it came from, and its projection.
-* A **workflow diagram** (layers as rectangles, tools as ovals), or at least a bullet list of your
-  analysis steps in order. The diagram is worth the most points of any single item.
+* A **workflow diagram** of your data processing from input layers to final result: layers as
+  rectangles, tools as ovals, in the order you ran them. The diagram is required for full credit
+  and is worth the most points of any single item (15). A written list of your steps in place of a
+  diagram is accepted, but it loses 5 of those points.
 * **Maps:** at least three intermediate pictures and one final results map, with all the required
   elements, described below.
 * A **discussion of your results**, including one limitation of your data or method and ending
@@ -115,11 +117,11 @@ sure your report shows it.
 | The source is named for every layer; a layer you digitized says so | 1.5 |
 | The coordinate system is given for every layer | 1.5 |
 | **Workflow diagram** | **/15** |
-| Drawn as a diagram: layers as rectangles, tools as ovals, arrows between them. An ordered bullet list in place of a diagram earns 1 | 3 |
-| Every layer in your data description appears in the diagram by name | 3 |
-| Every tool is named as the QGIS tool you ran, with its key setting (the buffer distance, the expression, the overlay type) | 3 |
-| Every criterion in your problem statement is carried out by a step in the diagram | 3 |
-| The steps run in an order that works, end in one final candidate layer, and match the layers shown in your maps | 3 |
+| Drawn as a diagram: layers as rectangles, tools as ovals, arrows between them. A written list of steps in place of a diagram is accepted but earns 0 here, and the four rows below are then graded on the list | 5 |
+| Every layer in your data description appears in the diagram by name | 2.5 |
+| Every tool is named as the QGIS tool you ran, with its key setting (the buffer distance, the expression, the overlay type) | 2.5 |
+| Every criterion in your problem statement is carried out by a step in the diagram | 2.5 |
+| The steps run in an order that works, end in one final candidate layer, and match the layers shown in your maps | 2.5 |
 | **Maps** | **/15** |
 | At least three intermediate results shown as maps or screenshots, such as a buffer, a selection and an overlay (1 each) | 3 |
 | Each intermediate picture has a caption saying which step it shows | 1 |

@@ -24,7 +24,7 @@ Dr. Dan Ames and Dr. James Halgren
 <!-- Tuesday of Week 13. Lab 12 is the final project: each student picks a site-selection problem and a Utah county and runs the Lab 11 pattern on it, on their own. Calling it a lab, not a "final project", is deliberate: it is one more lab, a little bigger, built from skills they already have. Introduce it, then spend the last part of class on sign-up and a first sketch. -->
 
 <!-- stamp:begin -->
-<!-- _footer: '<span>CCE 114 · Day 24 — Lab 12: Choose Your Own Adventure<span class="updated">Last Updated: 2026-11-17</span></span><span>© 2026 Daniel P. Ames · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>' -->
+<!-- _footer: '<span>CCE 114 · Day 24 — Lab 12: Choose Your Own Adventure<span class="updated">Last Updated: 2026-12-16</span></span><span>© 2026 Daniel P. Ames · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>' -->
 <!-- stamp:end -->
 
 ---
@@ -228,11 +228,11 @@ For whichever you pick: **What are the criteria? What data are required? What to
 
 - A **cover page** and a **problem statement** — what, where, and why
 - **All the data** — every layer, its source, its projection
-- A **workflow diagram** (or at least a bullet list of steps)
+- A **workflow diagram** of your data processing — a list of steps alone loses 5 of its 15 points
 - **Two maps** with all required elements
 - **Discussion and your recommendation** — the site you would pick, and why
 
-<!-- These are the required sections from the Mapping Term Project handout this lab replaced; the rubric on the Lab 12 page is the same 60 points (problem statement 5, data 5, workflow diagram 15, maps 15, working analysis 10, write-up 10). The workflow diagram is the biggest single item, so say so. Anything they downloaded needs a source named. -->
+<!-- These are the required sections from the Mapping Term Project handout this lab replaced; the rubric on the Lab 12 page is the same 60 points (problem statement 5, data 5, workflow diagram 15, maps 15, working analysis 10, write-up 10). The workflow diagram is the biggest single item, so say so, and say that a list of steps with no diagram is accepted but loses 5 of the 15. Anything they downloaded needs a source named. -->
 
 ---
 
