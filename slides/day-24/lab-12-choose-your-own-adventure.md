@@ -229,7 +229,7 @@ For whichever you pick: **What are the criteria? What data are required? What to
 - A **cover page** and a **problem statement** — what, where, and why
 - **All the data** — every layer, its source, its projection
 - A **workflow diagram** of your data processing — a list of steps alone loses 5 of its 15 points
-- **Two maps** with all required elements
+- **Maps:** at least three intermediate maps or screenshots, plus one final results map
 - **Discussion and your recommendation** — the site you would pick, and why
 
 <!-- These are the required sections from the Mapping Term Project handout this lab replaced; the rubric on the Lab 12 page is the same 60 points (problem statement 5, data 5, workflow diagram 15, maps 15, working analysis 10, write-up 10). The workflow diagram is the biggest single item, so say so, and say that a list of steps with no diagram is accepted but loses 5 of the 15. Anything they downloaded needs a source named. -->
@@ -243,7 +243,7 @@ For whichever you pick: **What are the criteria? What data are required? What to
 - All **required cartographic elements**: title, legend, scale bar, north arrow, neatline, data sources, projection
 - At least one **inset map** zoomed to the selected sites
 - A **point marker** on each selected site
-- **IMPORTANT:** also include maps of your **intermediate results** — the data you worked on to get to the final map
+- **IMPORTANT:** also include at least **three** maps or screenshots of your **intermediate results**, each with a caption saying which step it shows
 
 <!-- The intermediate maps are where most of the grade separation happens. A single beautiful final map with no evidence of the processing is not a complete submission. Screenshots from the QGIS map canvas are fine for the intermediates; the final map goes through Print Layout. -->
 
