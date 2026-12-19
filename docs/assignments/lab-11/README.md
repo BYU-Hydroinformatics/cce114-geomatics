@@ -74,8 +74,7 @@ You’ll also save all of your data layers for this project in a GeoPackage.
 3. Change the CRS to EPSG: 26912, our usual CRS for Utah  
 4. Use the Data Source Manager to connect to the Utah SGID web service via “ArcGIS REST Servers”. Look back at Lab 6, steps \#10-16 if you don’t remember how to do this. It may also still be connected if you are on the same computer that you used for Lab 6\.  
 5. Add the **Utah\_County\_Boundaries** layer (with the underscores) to the map, using the web service connection. Expand it and add the layer inside it.  
-    1. Don't use the similarly named UtahCountyBoundaries (no underscores). It is the same data, but QGIS 3.44 refuses to add it and reports *Could not retrieve layer extent*, the problem Lab 6 warned you about.  
-    2. If the REST server isn't answering at all, use the [Open SGID backup method from Lab 6](../lab-06/README.md#backup-method-connect-to-the-open-sgid-database-instead) and add `boundaries.county_boundaries` instead.  
+    1. If the REST server isn't answering at all, use the [Open SGID backup method from Lab 6](../lab-06/README.md#backup-method-connect-to-the-open-sgid-database-instead) and add `boundaries.county_boundaries` instead.  
 
 > [!WARNING]
 > **We will not be using the web service to access the larger datasets**, even though it is possible. There's over 400,000 lines in just the roads dataset, and **tools take much longer to run on files that aren't located locally** on your computer. If you're using tools on large datasets, sometimes it can be beneficial to download a large dataset and save the time.

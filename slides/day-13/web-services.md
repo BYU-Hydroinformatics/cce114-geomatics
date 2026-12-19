@@ -24,7 +24,7 @@ Dr. Dan Ames and Dr. James Halgren
 <!-- Thursday lecture plus a short follow-along. Today is a light introduction to web services built around one question, whether a service sends a picture or the features, then students follow along in QGIS: connect to UGRC's services, add three live layers, and upload a quick layout for the in-class activity. A rough budget for the 50 minutes: 15 minutes of slides, a 5-minute live demo of a WMS and a WFS, 15 minutes of follow-along, 10 minutes for the Map Experience pitch. The map on the right was made entirely from web services: no downloads, no unzipping. Concepts Exam 1 closed yesterday, so expect a tired room. -->
 
 <!-- stamp:begin -->
-<!-- _footer: '<span>CCE 114 · Day 13 — Web Services<span class="updated">Last Updated: 2026-10-28</span></span><span>© 2026 Daniel P. Ames · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>' -->
+<!-- _footer: '<span>CCE 114 · Day 13 — Web Services<span class="updated">Last Updated: 2026-12-19</span></span><span>© 2026 Daniel P. Ames · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>' -->
 <!-- stamp:end -->
 
 ---
@@ -247,7 +247,7 @@ By the end of class you should be able to:
 - Use the **search box**, not your eyes: `fault`, `bound`, `oil`
 - Names are **database names**: `QuaternaryFaults`, not "Quaternary Faults"
 - Not there? UGRC has a **second server** (Lab 6, step 18)
-- *Could not retrieve layer extent*? **Not your mistake.** Use **Isabel's** Open SGID fix at the end of **Lab&nbsp;6, Step&nbsp;3**
+- Server not answering? **Lab&nbsp;6, Step&nbsp;3** ends with a backup connection
 
 </div>
 <div>
@@ -257,7 +257,7 @@ By the end of class you should be able to:
 </div>
 </div>
 
-<!-- The searching is the real skill here. Tell students to search a fragment: "fault", "bound", "oil". If a dataset they found in the SGID Index does not appear, it is probably on a different UGRC endpoint; Lab 6 gives a second URL for exactly this case. Known problem since October 2026: about a third of the layers on UGRC's main server publish no extent, and QGIS 3.44 refuses to add those with "Could not retrieve layer extent". Lab 6 Step 3 now ends with a backup method, the Open SGID PostgreSQL connection (host opensgid.agrc.utah.gov, port 5432, database opensgid, user and password agrc, SSL disabled); have it set up on the projector machine before class and switch to it the moment the REST connection misbehaves. -->
+<!-- The searching is the real skill here. Tell students to search a fragment: "fault", "bound", "oil". If a dataset they found in the SGID Index does not appear, it is probably on a different UGRC endpoint; Lab 6 gives a second URL for exactly this case. If UGRC's REST server is down or will not answer, Lab 6 Step 3 ends with a backup method, the Open SGID PostgreSQL connection (host opensgid.agrc.utah.gov, port 5432, database opensgid, user and password agrc, SSL disabled). -->
 
 ---
 
@@ -346,6 +346,8 @@ The **Community and Professional Map Experience**, due **Wednesday of Week 10**:
 
 Revised 2026-10-15 after the first teaching, which ran long and felt like too much: the food-delivery analogy (fridge, takeout, delivery; WFS as raw ingredients) did not land, and the acronym tour buried the one idea students need. Now: the recap uses download versus Spotify; the OGC, WFS/WCS, and "outside the standards" slides became one "A picture, or the features?" slide built on a screenshot-versus-spreadsheet comparison, using the real WMS hillshade and a QGIS attribute table (web-features-table.png, copied from the Day 22 deck); the URL, REST directory, and single-service slides became one; the "Three ways", "They behave like any other layer", "Cautions", and "Lab 6 update" slides were cut, with the Open SGID fallback moved onto "Finding your layer" and the export-early caution onto the Lab 6 slide. WCS, vector tiles, OGC, and GetCapabilities now live only in speaker notes. web-source-types.png, web-wfs-ingredients.png, web-btn-*.png, web-service-url.jpg, web-rest-featureserver.png, web-opensgid-browse.png, and web-cautions.jpg are no longer used.
 
-Revised again 2026-10-15: the Student Innovator of the Year flyer was removed (a Fall 2026 announcement), and two "Live demo" slides open the Into QGIS section, because several UGRC layers fail in QGIS 3.44. They use a USGS 3DEP WMS and the USGS Mineral Resources Data System WFS, with USGS Topo, NEXRAD radar, and the USGS OGC API gages as extras in the notes. All were tested in QGIS 3.44.14 that day. Rerun tools/check_demo_services.py before teaching. web-demo-wms.jpg and web-demo-wfs.jpg are genuine QGIS 3.44 renders of those live services (the hillshade, and MRDS sites over the USGS Topo WMS), made headless with the same layer definitions as the check script. -->
+Revised again 2026-10-15: the Student Innovator of the Year flyer was removed (a Fall 2026 announcement), and two "Live demo" slides open the Into QGIS section, because several UGRC layers fail in QGIS 3.44. They use a USGS 3DEP WMS and the USGS Mineral Resources Data System WFS, with USGS Topo, NEXRAD radar, and the USGS OGC API gages as extras in the notes. All were tested in QGIS 3.44.14 that day. Rerun tools/check_demo_services.py before teaching. web-demo-wms.jpg and web-demo-wfs.jpg are genuine QGIS 3.44 renders of those live services (the hillshade, and MRDS sites over the USGS Topo WMS), made headless with the same layer definitions as the check script.
+
+Revised 2026-11-30: UGRC fixed the missing layer extents that made a third of its services fail in QGIS 3.44 (agrc/dolly-carton#62). The "Finding your layer" slide no longer warns about "Could not retrieve layer extent"; the Open SGID connection is now only the backup for a server outage. The live-demo slides stay, since they show a WMS and a WFS. -->
 
 <!-- Five minutes, in pairs, then a show of hands on the two worth arguing about: what a WMS actually sends back, and which service you need before you can buffer anything. Those are the two that decide whether a Lab 6 map works. If the room has no signal, put the URL on the board. The page is linked from the Week 7 page too. -->

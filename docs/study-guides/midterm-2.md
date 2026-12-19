@@ -56,7 +56,7 @@ a question and answer it out loud without notes. If you cannot, open that week's
 - Define a **GIS web service**, and say when to use one instead of downloading a file, and when a download is better
 - Tell services that send **a picture** (WMS, WMTS, XYZ tiles) from services that send **the features** (WFS, ArcGIS feature services), and say what you can and cannot do with each, such as selecting, measuring or buffering
 - Say what an ArcGIS **REST services directory** is, and what a FeatureServer or MapServer address gives you in QGIS
-- For Lab 6: which Data Source Manager entry connects QGIS to UGRC, where the layers you added actually live, and the backup method if a layer will not add
+- For Lab 6: which Data Source Manager entry connects QGIS to UGRC, where the layers you added actually live, and the backup method if UGRC's server is not answering
 
 ## Week 8 — Geodesy, Projections, and Coordinate Systems
 
