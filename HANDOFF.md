@@ -244,9 +244,13 @@ in speaker notes. Lab 6's Background got the same treatment, and its two food im
 The `services` self-check quiz was left as it was; its GetCapabilities question now goes beyond
 the slides, but the speaker note covers it.
 Later the same day the SIOY flyer came out, and two **Live demo** slides were added (a USGS
-3DEP WMS, then the USGS Mineral Resources WFS), because several UGRC layers do not load in QGIS
-3.44. **Before teaching Day 13, run `tools/check_demo_services.py`** with QGIS's Python (the
-command is in its docstring) to confirm the demo services still answer.
+3DEP WMS, then the USGS Mineral Resources WFS), because at the time several UGRC layers did not load
+in QGIS 3.44. UGRC fixed that on 2026-11-30 (agrc/dolly-carton#62), so Labs 6 and 11 and the Day 13
+deck now connect straight to the ArcGIS REST services, with the Open SGID database kept only as a
+backup for a server outage. The demo slides stay, since they show a WMS and a WFS. **Before teaching
+Day 13, run `tools/check_demo_services.py`** with QGIS's Python (the command is in its docstring) to
+confirm the demo services still answer, and re-run the two UGRC checks in the private repo
+(`plans/ugrc-extent-census.py` and `plans/ugrc-qgis-load-test.py`) in case the problem has come back.
 
 **Week 7 Thursday became a lecture (2026-10-09).** For Fall 2026 the instructor who usually
 teaches Thursday was away in Week 7, so the week became two lectures, with an easy follow-along at the end of Thursday in place of the full hands-on session.
